@@ -1,0 +1,45 @@
+Die St\"uckzahl f\"ur verg\"utete Wellen erfolgt laut \parencite[Gl. (5)]{trag2}:
+\begin{equation*}
+    n = 1 + \sqrt{ G' \cdot \si{mm} } \cdot 10^{-\left(0{,}33 + \frac{\sigma\tsub{S}}{712\si{N/mm^2}}\right)}.
+\end{equation*}
+Die Zugstreckgrenze $\sigma\tsub{S}$ ist dem \ref{sec: materialeigenschaften} zu entnehmen. Gemäß \parencite[Tab. 2]{trag2} wird das bezogene Spannungsgefälle für Wellenabsätze, in dem auch Freistiche gemäß der Beanspruchung
+\begin{align*}
+    \text{Zug-Druck und Biegung:} && G' & = \frac{2{,}3\cdot\left(1+\phi\right)}{r} \\
+    \text{Torsion:} && G' & = \frac{1{,}15}{r}
+\end{align*}
+berechnet. Zu beachten sind die zwei Bedingungen, die f\"ur den Koeffizient $\phi$ gelten. Von diesen geometrischen Bedingungen ist der Faktor $\phi$ abh\"anging. Es gilt:
+\begin{equation*}
+    \frac{d}{D} > 0{,}67 \quad \text{und} \quad r>0, \quad \text{dann} \quad \phi = \frac{1}{4 \cdot \sqrt{\frac{t}{r}} + 2},
+\end{equation*}
+sonst ist $\phi=0$. Die Werte der obigen Bedingung sind in \ref{tab: geometrie_stueckzahl} zu finden.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Gr\"o\ss{}e & A & B & C & Einheit\\
+        \hline
+        $d/D$ & \zwert{Delta_A} & \zwert{Delta_B} & \zwert{Delta_C} & -- \\
+        $\phi$ & \zwert{phi_A} & \zwert{phi_B} & \zwert{phi_C} & -- \\
+        \hline \hline
+    \end{tabular}
+    \caption{Geometrische Bedingung der St\"uckzahlen}
+    \label{tab: geometrie_stueckzahl}
+\end{table}
+\ref{tab: geometrie_stueckzahl} beinhaltet die Werte f\"ur das Verh\"altnis $\delta$ und den Koeffizient $\phi$. Zu sehen ist, dass die Bedingungen f\"ur das Spannungsgef\"alle erf\"ullt sind. \ref{tab: stueckzahl} enth\"alt die Werte der St\"uckzahlen. Diese sind auf Biegung und Zug/Druck, sowie Torsion aufgeteilt.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c c c}
+        \hline \hline
+        Stelle & Gr\"o\ss{}e & Formel & Zug/Druck & Biegung & Torsion & Einheit\\
+        \hline
+        \multirow{2}{*}{A} & Spannungsgef\"alle & $G'$ & \zwert{G_Azd} & \zwert{G_Ab} & \zwert{G_At} & \zeinh{G_At} \\
+        & St\"uckzahl & $n$ & \zwert{n_Azd} & \zwert{n_Ab} & \zwert{n_At} & -- \\
+        \multirow{2}{*}{B} & Spannungsgef\"alle & $G'$ & \zwert{G_Bzd} & \zwert{G_Bb} & \zwert{G_Bt} & \zeinh{G_Bt} \\
+        & St\"uckzahl & $n$ & \zwert{n_Bzd} & \zwert{n_Bb} & \zwert{n_Bt} & -- \\
+        \multirow{2}{*}{C} & Spannungsgef\"alle & $G'$ & \zwert{G_Czd} & \zwert{G_Cb} & \zwert{G_Ct} & \zeinh{G_Ct} \\
+        & St\"uckzahl & $n$ & \zwert{n_Czd} & \zwert{n_Cb} & \zwert{n_Ct} & -- \\
+        \hline \hline
+    \end{tabular}
+    \caption{Spannungsgef\"allen und St\"uckzahlen der Stellen A, B und C}
+    \label{tab: stueckzahl}
+\end{table}

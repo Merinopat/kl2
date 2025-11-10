@@ -1,0 +1,30 @@
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{images/zwischenwelle.jpg}
+    \caption{Mechanisches Ersatzmodell der Zwischenwelle}
+    \label{fig: Zwischenwelle}
+\end{figure}
+\ref{fig: Zwischenwelle} veranschaulicht das mechanische Ersatzmodell der Zwischenwelle. Das Festlager C und das Loslager D befinden sich jeweils nahe den Enden der Welle. Zwischen den beiden Lagern wirken die Kräfte der Zahnräder 2 und 3.
+Mit den Abst\"anden 
+\begin{equation*}
+    l\tsub{zw1} = \ztot{l_zw1}, \quad l\tsub{zw2} = \ztot{l_zw2} \quad \text{und} \quad l\tsub{zw3} = \ztot{l_zw3}
+\end{equation*}
+folgt f\"ur das Momentengleichgewicht um Punkt C:
+\begin{align*}
+\sum\Vec{M}\tsup{(C)}: && \myvec{l\tsub{zw1}\\\frac{d_2}{2}\\0}\times\myvec{G\ta \\ -G\tr \\ -G\ttg} + \myvec{l\tsub{zw2}\\\frac{d_3}{2}\\0}\times\myvec{-H\ta \\ -H\tr \\ H\ttg} + \myvec{l\tsub{zw3} \\0\\0}\times\myvec{0 \\ D\ty \\ -D\tz} &=\Vec{0} \\
+        && \myvec{-\frac{d_2}{2}\cdot G\ttg \\ l\tsub{zw1}\cdot G\ttg \\ -l\tsub{zw1}\cdot G\tr - \frac{d_2}{2}\cdot G\ta} + \myvec{\frac{d_3}{2}\cdot H\ttg \\ - l\tsub{zw2}\cdot H\ttg \\ -l\tsub{zw2}\cdot H\tr + \frac{d_3}{2}\cdot H\ta} + \myvec{ 0 \\ l\tsub{zw3}\cdot D\tz \\  l\tsub{zw3} \cdot D\ty } &=\Vec{0}
+\end{align*}
+Anhand der obigen Gleichung werden die Kr\"afte des Loslagers D errechnet.
+\begin{align*}
+    D\ty = \frac{l\tsub{zw1}\cdot G\tr + l\tsub{zw2} \cdot H\tr}{l\tsub{zw3}} + \frac{d_2 \cdot G\ta - d_3 \cdot H\ta}{2 \cdot l\tsub{zw3}} & = \ztot{D_y}\\
+    D\tz = \frac{l\tsub{zw2}}{l\tsub{zw3}}\cdot H\ttg -\frac{l\tsub{zw1}}{l\tsub{zw3}}\cdot G\ttg & = \ztot{D_z}
+\end{align*}
+Das Kr\"aftegleichgewicht des Systems lautet:
+\begin{align*}
+    \sum\Vec{F}: &&\myvec{C\tx \\ C\ty \\ C\tz} + \myvec{G\ta \\ -G\tr \\ -G\ttg} + \myvec{-H\ta \\ -H\tr \\ H\ttg} + \myvec{0 \\ D\ty \\ -D\tz} &=\Vec{0}
+\end{align*}
+% G\ttg = \frac{d_3}{d_2}\cdot H\ttg 
+Somit ergeben sich die Gleichungen f\"ur die Lagerkr\"afte C:
+\begin{equation*}
+    C\tx = H\ta - G\ta = \ztot{C_x}, \quad C\ty = G\tr +H\tr - D\ty = \ztot{C_y} \quad \text{und} \quad C\tz = D\tz + G\ttg -H\ttg = \ztot{C_z}
+\end{equation*}

@@ -1,0 +1,21 @@
+Der geometrische Größeneinflussfaktor $K_2(d)$ berücksichtigt, dass mit zunehmendem Durchmesser oder Dicken die Biegewechselfestigkeit in die Zug-/Druckwechselfestigkeit übergeht und die Torsionswechselfestigkeit entsprechend abnimmt. Nach \parencite[Gl. (15) und (16)]{trag2} gelten für die entsprechenden Belastungen:
+\begin{align*}
+    \text{Zug/Druck:} && K_2(d) & = 1, \\
+    \text{Biegung und Torsion:} && K_2(d) & = 1 - 0{,}2\cdot\frac{\log \left( d / \SI{7,5}{mm}\right)}{\log 20}.
+\end{align*}
+Zu bemerken ist, dass der Durchmesser f\"ur Zug/Druck beliebig sein kann, w\"ahrend der Durchmesser f\"ur andere Beanspruchungsarten sich zwischen $7{,}5$ und \SI{150}{mm} befinden m\"ussen.
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Stelle & Zug/Druck & Biegung & Torsion & Einheit \\ 
+        \hline 
+        A & \zwert{K_2Azd} & \zwert{K_2Ab} & \zwert{K_2At} & -- \\
+        B & \zwert{K_2Bzd} & \zwert{K_2Bb} & \zwert{K_2Bt} & -- \\
+        C & \zwert{K_2Czd} & \zwert{K_2Cb} & \zwert{K_2Ct} & -- \\
+        \hline \hline 
+    \end{tabular}
+    \caption{Geometrischer Gr\"o\ss{}eneinflussfaktor $K_2(d)$}
+    \label{tab: geometrischer_groesseneinflussfaktor}
+\end{table}

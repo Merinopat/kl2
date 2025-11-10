@@ -1,0 +1,19 @@
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{schnittlasten_negativ.jpg}
+    \caption{Negatives Schnittufer der Antriebswelle}
+    \label{fig: schnitt_neg}
+\end{figure}
+\ref{fig: schnitt_pos} stellt das positive Schnittufer der Antriebswelle dar. Die Variable $x$ nimmt in diesem Bereich die Werte von $\left[l\tsub{an1}, l\tsub{an2}\right]$.
+\begin{align*}
+    % \sum\Vec{F}: && -\myvec{N\tsub{x2} \\ Q\ty \\ Q\tz} + \myvec{-G\ta \\ G\tr \\ G\ttg} + \myvec{0 \\ E\ty \\ E\tz} & = \Vec{0} \\
+    \sum\Vec{M}\tsup{(S)}: &&  -\myvec{M\tsub{x2} \\ M\tsub{by2} \\ M\tsub{bz2}} + \myvec{l\tsub{an2} - x_2 \\ 0\\0}\times\myvec{0 \\ - E\ty \\ - E\tz} + \myvec{ l\tsub{an2} - x_2 \\ -\frac{d_1}{2}\\0}\times\myvec{-G\ta \\ G\tr \\ G\ttg} & = \Vec{0} \\
+        && \myvec{0 \\ \left( l\tsub{an2} - x_2 \right)\cdot E\tz \\ - \left( l\tsub{an2} - x_2 \right)\cdot E\ty} + \myvec{-\frac{d_1}{2}\cdot G\ttg \\ -\left( l\tsub{an2} - x_2 \right)\cdot G\ttg \\ \left( l\tsub{an2} - x_2 \right)\cdot G\tr - \frac{d_1}{2}\cdot G\ta} & = \myvec{M\tsub{x2} \\ M\tsub{by2} \\ M\tsub{bz2}}
+\end{align*}
+Aus den obigen Gleichungen folgt, dass:
+\begin{align*}
+    % N\tsub{x2} & = -G\ta & Q\ty & = G\tr + E\ty & Q\tz = G\ttg + E\tz \\
+    M\tsub{x2} & = -\frac{d_1}{2}\cdot G\ttg = -\ztot{M_an} \\ 
+    M\tsub{by2} & = \left( l\tsub{an2} - x_2 \right)\cdot\left(E\tz - G\ttg\right) \\
+    M\tsub{bz2} & = \left( l\tsub{an2} - x_2 \right)\cdot\left(G\tr - E\ty\right) - \frac{d_1}{2}\cdot G\ta
+\end{align*}

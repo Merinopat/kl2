@@ -1,0 +1,41 @@
+Die Klemml\"ange der vorliegenden Schraubverbindung $l\tsub{K}$ besteht aus den Klemml\"angen der Anschlussplatte $l\tsub{k}$ und des Schraubenflansches $l\tsub{kS}$.
+\begin{equation*}
+    l\tsub{K} = l\tsub{k} + l\tsub{kS} = \ztot{l_Gew}
+\end{equation*}
+Schrauben setzen sich aus Einzelelementen mit zylindrischen K\"orpern verschiedener Querschnitte $A_i$ und L\"angen $l_i$ zusammen. Mit dem Elastizit\"atsmodul $E\tsub{S}$ gilt f\"ur alle elastischen L\"angungen $f_i$, siehe \parencite[Gl. (17)]{vdi},
+\begin{equation*}
+    f_i = \frac{l_i \cdot F\tsub{Qmax}}{E\tsub{S} \cdot A_i}.
+\end{equation*}
+Aus der obigen Gleichung wird die in axialer Richtung wirkende elastische Nachgiebigkeit des Einzelelementes bestimmt, siehe \parencite[Gl. (18)]{vdi}.
+\begin{equation*}
+    \delta_i = \frac{f_i}{F\tsub{Qmax}} = \frac{l_i}{E\tsub{S} \cdot A_i}
+\end{equation*}
+Die gesamte elastische Nachgiebigkeit wird bestimmt, in dem alle Nachgiebigkeiten der Einzelelementen aufsummiert werden. Aus \parencite[Gl. (19)]{vdi} folgt
+\begin{equation*}
+    \delta\tsub{S} = \delta\tsub{SK} + \delta_1 + \delta_2 + \cdots + \delta\tsub{Gew} + \delta\tsub{GM} = \delta\tsub{SK} + \delta\tsub{GM} + \delta\tsub{Gew}
+\end{equation*}
+Die elastische Nachgiebigkeit des eingeschraubten Gewindeteils einschließlich der Mutter bzw. des Gewindebohrungsbereichs $\delta\tsub{GM}$ setzt sich aus den Nachgiebigkeiten des eingeschraubten Schraubengewindekerns $\delta\tsub{G}$ und des Mutter- bzw. Einschraubgewindebereichs $\delta\tsub{M}$ zusammen, siehe \parencite[Gl. (20)]{vdi}.
+\begin{equation*}
+    \delta\tsub{GM} = \delta\tsub{G} + \delta\tsub{M}
+\end{equation*}
+F\"ur die Nachgiebigkeit des Schraubengewindekerns $\delta\tsub{G}$ gilt nach \parencite[Gl. (21) bis (23)]{vdi}:
+\begin{equation*}
+    \delta\tsub{G} = \frac{l\tsub{G}}{E\tsub{S}\cdot A\tsub{d$_3$}} = \frac{0{,}5\cdot d}{E\tsub{S}\cdot A\tsub{d$_3$}} = \ztot{delta_G}
+\end{equation*}
+Den Wert des Kernquerschnittes $A_{\text{d}_3}$ ist \parencite[Tab. A11]{vdi} zu entnehmen, er betr\"agt $\ztot{A_d3}$.
+Anhand \parencite[Gl. (24) bis (27)]{vdi} die Nachgiebigkeit des Mutter- bzw. Einschraubgewindebereichs gilt bei den Durchsteckschraubverbindungen:
+\begin{equation*}
+    \delta\tsub{M} = \frac{l\tsub{M}}{E\tsub{M}\cdot A\tsub{N}} = \frac{0{,}4\cdot d}{E\tsub{S} \cdot \frac{\pi}{4}\cdot d^2} = \ztot{delta_M}
+\end{equation*}
+Die Nachgiebigkeit des nicht eingeschraubten belasteten Gewindeteils folgt aus \parencite[Gl. (28)]{vdi}.
+\begin{equation*}
+    \delta\tsub{Gew} = \frac{l\tsub{Gew}}{E\tsub{S} \cdot A\tsub{d$_3$}} = \ztot{delta_Gew}
+\end{equation*}
+\parencite[Gl. (29) und (30)]{vdi} gem\"a\ss{} gilt f\"ur die elastische Nachgiebigkeit des Kopfs von genormten Sechskantschrauben, dass
+\begin{equation*}
+    \delta\tsub{SK} = \frac{l\tsub{SK}}{E\tsub{S}\cdot A\tsub{N}} = \frac{0{,}5\cdot d}{E\tsub{S}\cdot A\tsub{N}} = \ztot{delta_SK}
+\end{equation*}
+Mittels der obigen Werte, betr\"agt die gesamte elastische Nachgiebigkeit der Schraube
+\begin{equation*}
+    \delta\tsub{S} = \delta\tsub{SK} + \delta\tsub{GM} + \delta\tsub{Gew} = \ztot{delta_S}.
+\end{equation*}

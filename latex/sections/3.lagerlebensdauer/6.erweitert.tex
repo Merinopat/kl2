@@ -1,0 +1,22 @@
+Es sind zwei zus\"atzliche Faktoren bei der Berechnung der erweiterten Lagerlebensdauer zu beachten: Lebensdauerbeiwert für die Zuverlässigkeit $\alpha_1$ und der Lebensdauerbeiwert $\alpha\tsub{ISO}$. Der Lebensdauerbeiwert kann der \ref{tab: werte_lagerlebensdauer} entnommen werden und nach \parencite[Tab. 12]{lagerleben} kann der Wert von dem Lebensdauerbeiwert f\"ur die Zuverl\"assigkeit von 99\% zu 25\% beschlossen werden. Zus\"atzlich wird nach Norm das Indize f\"ur die Bezeichnung der erweiterten Lagerlebensdauer ge\"andert. Die modifizierte Lagerlebensdauer kann nun berechnet werden:
+\begin{equation*}
+    L\tsub{1m} = \alpha_1 \cdot \alpha\tsub{ISO}\cdot L\tsub{10h}
+\end{equation*}
+\ref{tab: erweitert} beinhaltet die Endergebnisse zu \ref{sec: lagerlebensdauer}. Die Lager C, D, E und F haben eine Lebensdauer von mindestens 20.000 Stunden. Das Lager C \"uberschreitet die erforderliche Lebensdauer von \SI{50.000}{h}, diese Abweichung ist jedoch marginel und betr\"agt weniger als \SI{3}{percent}.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c}
+        \hline \hline
+        Lager & Wert & Einheit \\
+        \hline 
+        A & \zwert{L_1mhA} & \zeinh{L_1mhA} \\
+        B & \zwert{L_1mhB} & \zeinh{L_1mhB} \\
+        C & \zwert{L_1mhC} & \zeinh{L_1mhC} \\
+        D & \zwert{L_1mhD} & \zeinh{L_1mhD} \\
+        E & \zwert{L_1mhE} & \zeinh{L_1mhE} \\
+        F & \zwert{L_1mhF} & \zeinh{L_1mhF} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Erweiterte modifizierte Lagerlebensdauer}
+    \label{tab: erweitert}
+\end{table}

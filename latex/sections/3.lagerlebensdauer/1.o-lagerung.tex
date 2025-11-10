@@ -1,0 +1,50 @@
+F\"ur die angestellte Lagerung sind die Schr\"agkugellager \input{additional_files/lagernameA} und \input{additional_files/lagernameB}, entsprechend Lager A und B, zu verwenden, siehe Anhang. Beide haben den gleichen Druckwinkel $\alpha$ und sind als einreihige Schr\"agkugellager einzubauen. \ref{tab: 0-lager} beinhaltet die f\"ur die Lagerlebensdauer wichtigen Parameter der Lager A und B. Die Datenbl\"atter sind dem Anhang zu entnehmen.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}  
+        \hline \hline
+        Lager & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline 
+        \multirow{2}{*}{A}& Druckwinkel & $\alpha$ & 40 & \si{\degree}\\
+                & Dynamische Tragzahl & $C\tsub{r}$ & \zwert{C_rA} & \zeinh{C_rA}\\
+        \hline
+        \multirow{2}{*}{B}& Druckwinkel & $\alpha$ & 40 & \si{\degree}\\
+                & Dynamische Tragzahl & $C\tsub{r}$ & \zwert{C_rB} & \zeinh{C_rB}\\
+        \hline \hline
+    \end{tabular}
+    \caption{Parameter der Lager A und B}
+    \label{tab: 0-lager}
+\end{table}
+Nach \parencite[Tab. 3]{lagerleben} sind die Belastungsverhaeltnisse der Axial- zu Radiallast ben\"otigt. Der Weibull-Exponent $e$ ist der gleichen Tabelle zu entnehmen. Da der Druckwinkel der Lager $\alpha$ 40\si{\degree} betr\"agt, hat der Weibull-Exponent den Wert 1{,}14. Es gilt:
+\begin{equation*}
+    \input{additional_files/belastungsverhaeltnis_lagerlebensdauer_A.tex}
+    \quad \text{und} \quad  
+    \input{additional_files/belastungsverhaeltnis_lagerlebensdauer_B.tex}.
+\end{equation*}
+Aus den obigen Gleichungen werden die Werte f\"ur die dynamischen Radial- und Axiallastfaktoren, $X$ und $Y$, f\"ur das jeweilige Lager aus \parencite[Tab. 3]{lagerleben} entnommen.
+\begin{equation*}
+    X\tsub{A} = \zwert{X_A}  \quad \text{und} \quad  Y\tsub{A} = \zwert{Y_A}, \quad \text{sowie} \quad X\tsub{B} = \zwert{Y_A} \quad \text{und} \quad  Y\tsub{B} = \zwert{Y_B}.
+\end{equation*}
+Die dynamische aequivalente radiale Belastung $P\tr$ ergibt sich aus \parencite[Gl. (3)]{lagerleben}:
+\begin{align*}
+    P\tsub{r} = X\cdot F\tr + Y\cdot F\ta
+\end{align*}
+Die tabellarische \"Ubersicht der berechneten Lagerkräfte ist in \ref{tab: 0-lager2} dargestellt.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+         Lager & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+         \hline 
+         \multirow{3}{*}{A} & Dynamischer Radiallastfaktor & $X$ & \zwert{X_A} & -- \\
+                    & Dynamischer Axiallastfaktor & $Y$ & \zwert{Y_A} & -- \\
+                    & Dynamische Radiale Belastung & $P\tr$ & \zwert{P_rA} &\zeinh{P_rA} \\
+        \hline 
+        \multirow{3}{*}{B} & Dynamischer Radiallastfaktor & $X$ & \zwert{X_B} & -- \\
+                    & Dynamischer Axiallastfaktor & $Y$ & \zwert{Y_B} & -- \\
+                    & Dynamische Radiale Belastung & $P\tr$ & \zwert{P_rB} &\zeinh{P_rB} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Dynamische Gr\"o\ss{}en der Lager A und B}
+    \label{tab: 0-lager2}
+\end{table}

@@ -1,0 +1,21 @@
+Die zu untersuchenden kritische Stellen sind Stelle B und C. Die Auswahl der kritischen Stelle folgt anhand des Kriteriums der Beziehung der Biegekerbspannungen:
+\begin{equation} \label{eq: beziehung_biegekerbspannung}
+    \sigma\tsub{ba,kerb} = \beta_{\sigma}\cdot\sigma\tsub{ba}.
+\end{equation}
+Das Kriterium ist nur bei dynamischen Belastungen anwendbar, somit wird die in \ref{tab: wirkende} Spannungsamplitden f\"ur Biegung der Stellen B und C gebraucht. Zus\"atzlich muss die Kerbwirkungszahl $\beta_{\sigma}$ f\"ur die dynamische Biegung errechnet werden. Laut \parencite[Gl. (4)]{trag2} ist die Kerbwirkungszahl definiert als
+\begin{equation} \label{eq: kerbwirkungszahl}
+    \beta_{\sigma,\tau} = \frac{\alpha_{\sigma,\tau}}{n},
+\end{equation}
+dieser besteht aus der St\"uckzahl $n$ und der Formzahl $\alpha_{\sigma,\tau}$, welche in folgenden Unterabschnitten berechnet werden. Die Gr\"o\ss{}en werden demn\"achst f\"ur alle Beanspruchungsarten berechnet, da diese in weiteren Rechnungen erfordert sind.
+
+\subsubsection{Formzahl} \label{sec: formzahl}
+    \input{sections/5.tragfaehigkeitsnachweis/3.kritische_stelle/1.formzahl.tex}
+
+\subsubsection{St\"uckzahl}
+    \input{sections/5.tragfaehigkeitsnachweis/3.kritische_stelle/2.stueckzahl.tex}
+
+\subsubsection{Kerbwirkungszahl}
+    \input{sections/5.tragfaehigkeitsnachweis/3.kritische_stelle/3.kerbwirkungszahl.tex}
+
+\subsubsection{Kritische Stelle}
+    \input{sections/5.tragfaehigkeitsnachweis/3.kritische_stelle/4.kritische.tex}

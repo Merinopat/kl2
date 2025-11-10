@@ -1,0 +1,19 @@
+Im Gegensatz zu den Kr\"aften in den Zahnradpaaren unterscheiden sich die an den Zahnr\"adern wirkenden Torsionsmomente. Die Torsionsmomente an Zahnrad 1 und Zahnrad 4 entsprechen dem Antriebs- bzw. dem Abtriebsmoment, da es sich um die einzigen angreifenden Momente handelt. Zahnrad 1 treibt das Zahnrad 2 an mit der \"Ubersetzung $i\tsub{12,real}$. Das gleiche Verh\"altnis gilt f\"ur das andere Zahnradpaar. Das Verh\"altnis ist in \parencite[S. 373]{Maschinenelemente} beschrieben und f\"ur einen Wirkungsgrad $\eta$ von 100\% gilt, dass
+\begin{equation*}
+    i \coloneq -\frac{M\tsub{ab}}{M\tsub{an}} \quad \Rightarrow \quad T_2 \coloneq - i\tsub{12,real}\cdot T_1 = \ztot{T_2} 
+        \quad \text{und} \quad 
+    T_3 \coloneq - \frac{T_4}{i\tsub{34,real}} = \ztot{T_3},
+\end{equation*}
+wobei $T_1 = M\tsub{an} =  \ztot{T_1}$ und $T_4 = M\tsub{ab} = \ztot{T_4}$ sind. In \ref{tab: torsionsmomente} sind die Torsionsmomente dargestellt.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c c }
+        \hline \hline
+        Gr\"o\ss{}e& Zahnrad 1 & Zahnrad 2 & Zahnrad 3 & Zahnrad 4 & Einheit \\
+        \hline 
+        Torsionsmoment & \zwert{T_1} & \zwert{T_2} & \zwert{T_3} & \zwert{T_4} & \zeinh{T_1}\\
+        \hline \hline
+    \end{tabular}
+    \caption{Torsionsmomente}
+    \label{tab: torsionsmomente}
+\end{table}

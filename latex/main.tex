@@ -1,0 +1,207 @@
+\documentclass[11pt,german]{article}
+\usepackage[ngerman]{babel}
+
+% Set page size and margins
+\usepackage[letterpaper,top=2cm,bottom=2cm,left=3cm,right=2cm,marginparwidth=1.75cm]{geometry}
+
+
+% Useful packages
+\usepackage[utf8]{inputenc}
+% Package for Math Symbols
+\usepackage{amsmath}
+% Package for SI-Units
+\usepackage[locale=DE, detect-all, output-decimal-marker={,}]{siunitx}
+    % Changes rpm to U pro Minute U/min^{-1}
+    \DeclareSIUnit{\Umdrehung}{U}
+    \DeclareSIUnit{\Upm}{\Umdrehung\per\minute} % U/min
+
+\usepackage{xstring}
+
+% Package for CSV files
+\usepackage{csvsimple}
+
+\usepackage{mathtools}
+
+\usepackage{csquotes}
+
+ % Package for
+\usepackage{gensymb}
+% Package for Hyperlinks
+\usepackage[colorlinks=true, allcolors=black]{hyperref}
+%\usepackage[hyphens]{url}
+\hypersetup{breaklinks=true}
+%\urlstyle{same}
+% Package for Opening Files
+
+%\usepackage{fontspec}
+% Package for Intervals
+\usepackage{interval}
+% Package for Float-Environment
+\usepackage{floatrow}
+% Package for Graphics (figures)
+\usepackage{graphicx}
+% Package for Tables
+\usepackage{tabularx}
+% Package for Multiple Rows in Tables
+	% Set-up for Tables
+	\floatsetup[table]{capposition=top}
+\usepackage{multirow}
+% Package for Headers and Footnotes 
+\usepackage{fancyhdr}
+	% Turn on the style
+	\pagestyle{fancy}
+	% Clear the header and footer
+	\fancyhead{}
+	\fancyfoot{}
+	% Set the right side of the footer to be the page number
+	\fancyfoot[R]{\thepage}
+% Package for Spacing
+\usepackage{xspace}
+% Package for References
+\usepackage[style=alphabetic,
+			backend=bibtex]{biblatex}
+	\addbibresource{references.bib}
+% PDF Package 
+\usepackage{pdfpages}
+% Package for Appendix
+\usepackage[titletoc, toc, title, page]{appendix}
+	\renewcommand\appendixname{Anhang}
+	\renewcommand\appendixpagename{Anhang}
+	\renewcommand\appendixtocname{Anhang}
+
+% Set Graphics path
+\graphicspath{ {./images/} }
+
+% No indentation
+\setlength\parindent{0pt}
+
+%\usepackage{csquotes}
+
+% Custom Commands	
+	%Vectors
+	\newcommand{\myvec}[1]{\ensuremath{\begin{pmatrix}#1\end{pmatrix}}}
+
+	% Index as text
+	\newcommand{\tsub}[1]{_{\text{#1}}}
+	\newcommand{\tx}{_{\text{x}}}
+	\newcommand{\ty}{_{\text{y}}}
+	\newcommand{\tz}{_{\text{z}}}
+	\newcommand{\tr}{_{\text{r}}}
+	\newcommand{\ttg}{_{\text{t}}}
+	\newcommand{\ta}{_{\text{a}}}
+	% Supscript as text
+	\newcommand{\tsup}[1]{^{\text{#1}}}
+	
+% Reads the magnitude from the CSV for a given key
+\newcommand{\zwert}[1]{%
+  \csvreader[
+    separator=semicolon,
+    head to column names,
+    filter test=\ifcsvstrcmp{\csvcoli}{#1}
+  ]{additional_files/var_py.csv}{}{\num{\csvcolii}}%
+}
+
+% Reads the unit from the CSV for a given key
+\newcommand{\zeinh}[1]{%
+  \csvreader[
+    separator=semicolon,
+    head to column names,
+    filter test=\ifcsvstrcmp{\csvcoli}{#1}
+  ]{additional_files/var_py.csv}{}{\si{\csvcoliii}}%
+}
+
+\newcommand{\ztot}[1]{%
+  \csvreader[
+    separator=semicolon,
+    head to column names,
+    filter expr={test{\ifcsvstrcmp{\csvcoli}{#1}}}
+  ]{additional_files/var_py.csv}{}%
+  {\SI{\csvcolii}{\csvcoliii}}%
+}
+
+
+% Table of Contents' Depth setting
+\setcounter{tocdepth}{3}
+
+\begin{document}
+    % Deckblatt mit Einverstaendniserklaerung
+    %\includepdf[pages=-]{additional_files/erklaerungen/testat_1.pdf}
+	% Automates the Self-referencing of Float-objects
+	\let\ref\autoref
+	% Page Formatting
+	\pagenumbering{roman}
+	\setcounter{page}{3}
+	% Table of Contents
+	\tableofcontents
+	% List of Tables
+	\cleardoublepage
+	\listoftables
+	\addcontentsline{toc}{section}{Tabellenverzeichnis}
+	\cleardoublepage
+	% List of Figures
+	\listoffigures
+	\addcontentsline{toc}{section}{Abbildungsverzeichnis}
+	\cleardoublepage
+	
+	% Add List of Figures and Appendix
+
+	% Page Formatting
+	\pagenumbering{arabic}
+	\setcounter{page}{7}
+
+
+    \section{Zahnrad}
+        \input{sections/1.zahnraeder/zahnrad.tex}
+
+    \section{Wellen}
+        \input{sections/2.wellen/wellen.tex}
+
+    \section{Lagerlebensdauer} \label{sec: lagerlebensdauer}
+        \input{sections/3.lagerlebensdauer/lagerlebensdauer.tex}
+
+    \section{Welle-Nabe-Verbindungen}
+
+    \section{Tragf\"ahigkeitsnachweis an Antriebswelle}
+        \input{sections/5.tragfaehigkeitsnachweis/tragfaehigkeitsnachweis.tex}
+
+    \section{Schraubenflansch}
+        \input{sections/6.schraubenflansch/schraubenflansch.tex}
+
+    \section{Kompaktzylinder}
+        \input{sections/7.pneumatikzylinder/pneumatikzylinder.tex}
+    
+    \clearpage
+
+    \addcontentsline{toc}{section}{Literaturverzeichnis}
+    \section*{Literaturverzeichnis}
+        \printbibliography[type=book, title=Buch]
+        \printbibliography[type=inbook, title = Kapitel in einem Buch]
+        \printbibliography[type=manual, title=Norm]
+        \printbibliography[type=online, title= Online Resource]
+    
+    \clearpage
+
+    \pagenumbering{Roman}
+    \setcounter{page}{1}
+    \appendix 
+    \appendixpage
+        % Lager A
+        \includepdf[pages=-]{additional_files/komponenten/lager/7007-B-XL-TVP.pdf}
+        % Lager B
+        \includepdf[pages=-]{additional_files/komponenten/lager/7008-B-XL-TVP.pdf}
+        % Lager C
+        \includepdf[pages=-]{additional_files/komponenten/lager/6007.pdf}
+        % Lager F
+        \includepdf[pages=-]{additional_files/komponenten/lager/6207.pdf}
+        % Lager D
+        \includepdf[pages=-]{additional_files/komponenten/lager/NU1007-XL-M1.pdf}
+        % Lager E
+        \includepdf[pages=-]{additional_files/komponenten/lager/NU1006-XL-M1.pdf}
+        \includepdf[pages=-]
+        % Kompaktzylinder
+        {additional_files/komponenten/pneumatikzylinder/kompaktzylinder.pdf}
+        \includepdf[pages=-]{additional_files/komponenten/pneumatikzylinder/flexo-kupplung.pdf}
+        \includepdf[pages=-]{additional_files/komponenten/pneumatikzylinder/flexo-kupplung_datasheet.pdf}
+	   \includepdf[pages=-]{additional_files/komponenten/pneumatikzylinder/steckverschraubung.pdf}
+       
+\end{document}

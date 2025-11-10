@@ -1,0 +1,69 @@
+Die Berechnung des Tragf\"ahigkeitsnachweises richtet sich nach den Normbl\"attern des DIN 743. Es wurden stets aktuelle Datenbl\"attern genommen, um die Korrektheit mit den Berechnungsvorschriften einzuhalten. Die Abst\"ande der Stellen A, B und C richten sich nach dem Anfang der Welle. Obwohl Punkte A und C Freistiche, und Punkt B ein Wellenabsatz, sind, werden die Berechnungen,  nach \parencite[Abs. 5.2.2]{trag2}, in ausreichender N\"aherung f\"ur Wellenabs\"atze vorgemacht. Die geometrischen Bezeichnungen sind f\"ur die Freistiche aus \parencite[Bild 11]{trag2} und f\"ur den Absatz aus \parencite[Bild 8, 9 und 10]{trag2} zu entnehmen. Die Tiefe $t$ des Absatzes betr\"agt:
+\begin{equation*}
+    t\tsub{B} = \frac{D\tsub{B} - d\tsub{B}}{2} = \ztot{t_B},
+\end{equation*}
+wobei $D$ den Bauteildurchmesser am Wellenabsatz und $d$ Bauteildurchmesser im Kerbquerschnitt beschreiben. Die geometrische Gr\"o\ss{}en der Freistische werden nach \parencite[Tab. 1]{frei} f\"ur die Form F. Beide Freistiche haben die Durchmesser im Bereich von \"uber 18 bis 80 mm. Zu bevorzugen sind die Radien der Reihe 1.
+\begin{equation*}
+    t\tsub{A} = \frac{D\tsub{A}-D\tsub{1A}}{2} = \ztot{t_A} \quad\text{und}\quad t\tsub{C} = \frac{D\tsub{C}-D\tsub{1C}}{2} = \ztot{t_C}.
+\end{equation*}
+Die Welle wird auf statischen Zug/Druck und Torsion, sowie auf dynamische Biegung beansprucht. Die statische Torsion und der statische Zug/Druck betragen:
+\begin{equation*}
+    M\tsub{bmA,B,C} = M\tsub{t} = \ztot{T_1} \quad \text{und} \quad F\tsub{zdmA,B,C} = N\tx = \ztot{N_x1}.
+\end{equation*}
+Da die Beanspruchung auf Zug oder Druck keinen Einfluss auf die Berechnungen hat, wird ausschließlich mit Betr\"agen gearbeitet. Die Stellen A, B und C, befinden sich im ersten Bereich, siehe \ref{sec: schnittlasten}. Somit kann das Biegemoment anhand der \ref{eq: biegemoment} bestimmt werden. Es folgt, dass
+\begin{equation*}
+    M\tsub{baA} = \ztot{M_baA}, \quad M\tsub{baB} = \ztot{M_baB} \quad \text{und} \quad M\tsub{baC} = \ztot{M_baC}.
+\end{equation*}
+Die restlichen Beanspruchungen existieren nicht, somit ist deren Wert 0. \ref{tab: parameter_tragfaehigkeit} fasst die obigen Beobachtungen zusammen.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Punkt & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline 
+        \multirow{8}{*}{A}& Abstand & $x\tsub{A}$ & \zwert{x_A} & \zeinh{x_A} \\
+            & Kerbquerschnitt & $d\tsub{A}$ & \zwert{d_A} & \zeinh{d_A} \\
+            & Wellenabsatz & $D\tsub{A}$ & \zwert{D_A} & \zeinh{D_A} \\
+            & Kerbradius & $r\tsub{A}$ & \zwert{r_A} & \zeinh{r_A} \\
+            & Kerbtiefe & $t\tsub{A}$ & \zwert{t_A} & \zeinh{t_A} \\
+            & Statischer Druck & $F\tsub{zdmA}$ & \zwert{F_zdmA} & \zeinh{F_zdmA} \\
+            & Statische Torsion & $M\tsub{tmA}$ & \zwert{M_tmA} & \zeinh{M_tmA} \\
+            & Dynamische Biegung & $M\tsub{baA}$ & \zwert{M_baA} & \zeinh{M_baA} \\
+        \hline
+        \multirow{8}{*}{B} & Abstand & $x\tsub{B}$ & \zwert{x_B} & \zeinh{x_B} \\
+            & Kerbquerschnitt & $d\tsub{B}$ & \zwert{d_B} & \zeinh{d_B} \\
+            & Wellenabsatz & $D\tsub{B}$ & \zwert{D_B} & \zeinh{D_B} \\
+            & Kerbradius & $r\tsub{B}$ & \zwert{r_B} & \zeinh{r_B} \\
+            & Kerbtiefe & $t\tsub{B}$ & \zwert{t_B} & \zeinh{t_B} \\
+            & Statischer Druck & $F\tsub{zdmB}$ & \zwert{F_zdmB} & \zeinh{F_zdmB} \\
+            & Statische Torsion & $M\tsub{tmB}$ & \zwert{M_tmB} & \zeinh{M_tmB} \\
+            & Dynamische Biegung & $M\tsub{baB}$ & \zwert{M_baB} & \zeinh{M_baB} \\
+        \hline
+        \multirow{8}{*}{C}& Abstand & $x\tsub{C}$ & \zwert{x_C} & \zeinh{x_C} \\
+            & Kerbquerschnittdurchmesser & $d\tsub{C}$ & \zwert{d_C} & \zeinh{d_C} \\
+            & Wellenabsatzdurchmesser & $D\tsub{C}$ & \zwert{D_C} & \zeinh{D_C} \\
+            & Kerbradius & $r\tsub{C}$ & \zwert{r_C} & \zeinh{r_C} \\
+            & Kerbtiefe & $t\tsub{C}$ & \zwert{t_C} & \zeinh{t_C} \\
+            & Statischer Druck & $F\tsub{zdmC}$ & \zwert{F_zdmC} & \zeinh{F_zdmC} \\
+            & Statische Torsion & $M\tsub{tmC}$ & \zwert{M_tmC} & \zeinh{M_tmC} \\
+            & Dynamische Biegung & $M\tsub{baC}$ & \zwert{M_baC} & \zeinh{M_baC} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Geometrische und physikalische Parameter f\"ur Punkte A, B und C}
+    \label{tab: parameter_tragfaehigkeit}
+\end{table}
+
+\subsection{Wirkende und maximale Spannungen} \label{sec: wirkende_spannungen}
+    \input{sections/5.tragfaehigkeitsnachweis/1.wirkende/wirkende.tex}
+
+\subsection{Materialeigenschaften} \label{sec: materialeigenschaften}
+    \input{sections/5.tragfaehigkeitsnachweis/2.material/material.tex}
+
+\subsection{Auswahl der kritischen Stelle}
+    \input{sections/5.tragfaehigkeitsnachweis/3.kritische_stelle/kritische_stelle.tex}
+
+\subsection{Tragf\"ahigkeitsnachweis f\"ur Vermeiden bleibender Verformung}
+    \input{sections/5.tragfaehigkeitsnachweis/4.verformung/verformung.tex}
+
+\subsection{Nachweis des Vermeidens von Dauerbr\"uchen}
+    \input{sections/5.tragfaehigkeitsnachweis/5.dauerbruch/dauerbruch.tex}

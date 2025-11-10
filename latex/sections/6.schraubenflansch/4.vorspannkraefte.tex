@@ -1,0 +1,46 @@
+In \parencite[Abs. 5.4.2.1]{vdi} sind die Vorschriften f\"ur die Berechnung der durch das Setzen verursachten Vorspannkraftverlusten. Der \parencite[Tab. 5]{vdi} sind die abgesch\"atzten der Setzbetr\"age f\"ur Verbindungen zu entnehmen, siehe \ref{tab: richtwerte}. Die Belastungsart ist der Schub und die mittlere Rautiefe $R\tsub{zS}$ betr\"agt \ztot{R_zS}.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c c}
+        \hline \hline
+             & Im Gewinde & Je Kopfauflage & Je Mutterauflage & Je Trennfuge & Einheit \\
+        \hline 
+        Richwerte & \zwert{f_ZGew} & \zwert{f_ZK} & \zwert{f_ZM} & \zwert{f_ZT} & \zeinh{f_Z}
+        \\
+        \hline \hline
+    \end{tabular}
+    \caption{Richtwerte für Setzbetr\"age}
+    \label{tab: richtwerte}
+\end{table}
+Die Summer der einzelnen plastischen Verformungen (siehe \ref{tab: richtwerte}) bilden die gesamte plastische Verformung: 
+\begin{equation*}
+    f\tsub{Z} = f\tsub{Gew} + f\tsub{K} + f\tsub{M} + f\tsub{T} = \ztot{f_Z}.
+\end{equation*}
+Der Vorspannkraftverlust erfolgt nach \parencite[Gl. (113)]{vdi}:
+\begin{equation*}
+    F\tsub{Z} = \frac{ f\tsub{Z} }{ \delta\tsub{S} + \delta\tsub{P}} = \ztot{F_Z}.
+\end{equation*}
+Es liegen keine Temperatur\"anderungen, somit gilt
+\begin{equation*}
+    \Delta F\tsub{Vth} = 0.
+\end{equation*}
+Die Fliessgrenze ist nach \parencite[Gl. (143)]{vdi} zu bestimmen.
+\begin{equation*}
+    \sigma\tsub{M zul} =\frac{R\tsub{p0,2min}}{\sqrt{ 1 + 3\left[\frac{3}{2}\cdot \frac{d_2}{d_0}\cdot\left(\frac{P}{\pi\cdot d_2} + 1{,}155\cdot\mu\tsub{Gmin}\right)\right]^2 }} = \ztot{sigma_Mzul}
+\end{equation*}
+Anhand des obigen Wertes, wird die Montagevorspannkraft nach \parencite[Gl. (144)]{vdi} berechnet:
+\begin{equation*}
+    F\tsub{M zul} = \sigma\tsub{M zul}\cdot A_0 \cdot \nu 
+\end{equation*}
+Die Mindestmontagevorspannkraft ist definiert als
+\begin{equation*}
+    F\tsub{V min} = \frac{F\tsub{M zul}}{\alpha\tsub{A}} - F\tsub{Z} = \ztot{F_Vmin},
+\end{equation*}
+siehe \parencite[Gl. (R12/1)]{vdi}, wobei $F\tsub{A max}$ und $\Delta F\tsub{Vth}$ null sind. Aus \parencite[R12]{vdi} schlie\ss{}t sich, dass $F\tsub{V min}$ und $F\tsub{KR min}$ sind gleich. Nach \parencite[Gl. (135)]{vdi} gilt f\"ur die Mindestmontagevorspannkraft:
+\begin{equation*}
+    F\tsub{M min} = F\tsub{V min} + F\tsub{Z} = \ztot{F_Mmin}.
+\end{equation*}
+Die Mindestmontagevorspannkraft berechnet sich aus \parencite[Gl. (130)]{vdi}, und zwar
+\begin{equation*}
+    F\tsub{Mmin} = \frac{F\tsub{Mmax}}{\alpha\tsub{A}} = \ztot{F_Mmin}.
+\end{equation*}

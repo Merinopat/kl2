@@ -1,0 +1,37 @@
+Die Rechenvorgehensweisen der Lebensdauer f\"ur alle Lagerarten sind in \parencite{lagerleben} beschrieben. Die Formel lautet:
+\begin{equation*}
+    L_{10} = \left(\frac{C\tr}{P}\right)^p,
+\end{equation*}
+wobei $p$ der in \ref{sec: schaeffler} definierte Lebensdauerexponent ist. Diese Werte \"uberschneiden sich mit den aus \parencite[Gl. (4) und (16)]{lagerleben}, da Schaeffler die DIN ISO 281 Vorschriften nutzt. Zu beachten ist, dass im Gegensatz zu der Norm nicht die \"aquivalente radiale Belastung nach \parencite{lagerleben}, sondern die aus \parencite{schaeffler} benutzt wird. Die Werte der obigen Gleichung sind in Millionen Umdrehungen gegeben. Da die Ma\ss{}einheit in Stunden intuitiver ist, wird diese auch in solche umgewandelt.
+\begin{equation*}
+    L\tsub{10h} = \frac{16.666}{n}\cdot\left(\frac{C\tr}{P}\right)^p
+\end{equation*}
+\ref{tab: nominel} beinhaltet die oben erw\"ahnten Gr\"o\ss{}en. Die nominelle Lebensdauer ist in $10^6$ Umdrehungen gegeben.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c c}
+        \hline \hline 
+        Lager & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline
+        \multirow{2}{*}{A} & Nominelle Lebensdauer & $L_{10}$ & \zwert{L_10A} & $10^6$ \si{U} \\
+            & Nomienlle Lebensdauer in Stunden& $L\tsub{10h}$ & \zwert{L_10hA} & \zeinh{L_10hA} \\
+        \hline
+        \multirow{2}{*}{B} & Nominelle Lebensdauer & $L_{10}$ & \zwert{L_10B} & $10^6$ \si{U} \\
+            & Nomienlle Lebensdauer in Stunden & $L\tsub{10h}$ & \zwert{L_10hB} & \zeinh{L_10hB} \\
+        \hline
+        \multirow{2}{*}{C} & Nominelle Lebensdauer & $L_{10}$ & \zwert{L_10C} & $10^6$ \si{U} \\
+            & Nomienlle Lebensdauer in Stunden & $L\tsub{10h}$ & \zwert{L_10hC} & \zeinh{L_10hC} \\
+        \hline
+        \multirow{2}{*}{D} & Nominelle Lebensdauer & $L_{10}$ & \zwert{L_10D} & $10^6$ \si{U} \\
+            & Nomienlle Lebensdauer in Stunden & $L\tsub{10h}$ & \zwert{L_10hD} & \zeinh{L_10hD} \\
+        \hline
+        \multirow{2}{*}{E} & Nominelle Lebensdauer & $L_{10}$ & \zwert{L_10E} & $10^6$ \si{U} \\
+            & Nomienlle Lebensdauer in Stunden & $L\tsub{10h}$ & \zwert{L_10hE} & \zeinh{L_10hE} \\
+        \hline
+        \multirow{2}{*}{F} & Nominelle Lebensdauer & $L_{10}$ & \zwert{L_10F} & $10^6$ \si{U} \\
+            & Nomienlle Lebensdauer in Stunden & $L\tsub{10h}$ & \zwert{L_10hF} & \zeinh{L_10hF} \\
+        \hline
+    \end{tabular}
+    \caption{Ergebnisse der nominellen Lagerlebensdauer}
+    \label{tab: nominel}
+\end{table}

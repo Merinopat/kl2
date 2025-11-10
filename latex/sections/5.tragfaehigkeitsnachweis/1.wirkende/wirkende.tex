@@ -1,0 +1,46 @@
+Mit den Belastungswerten aus \ref{tab: parameter_tragfaehigkeit} werden die wirkenden und maximalen Spannungen berechnet, gemäß \parencite[Tab. 1]{trag1} und \parencite[Tab. 4]{trag1}. Die Spannungsamplituden entsprechen den dynamischen Belastungen, die Mittelwerte den statischen. Da es sich um Vollwellen handelt, werden die folgenden Querschnittsflächen und Widerstandsmomente verwendet:
+\begin{equation*}
+    A = \frac{\pi}{4}\cdot d^2, \quad W\tsub{b} = \frac{\pi}{32}\cdot d^3 \quad \text{und} \quad W\tsub{b} = \frac{\pi}{16}\cdot d^3,
+\end{equation*}
+dabei bezeichnet $d$ den jeweiligen Kerbquerschnittsdurchmesser der betrachteten Stelle. Für die statischen Beanspruchungen sowie die dynamische Biegung gelten gemäß \parencite[Tab. 1]{trag1} die folgenden Spannungen: 
+\begin{align*}
+    \text{Statischer Zug/Druck:} && \sigma\tsub{zdm} & = \frac{F\tsub{zdm}}{A} \\
+    \text{Statische Torsion:} && \tau\tsub{tmA} & = \frac{M\tsub{tm}}{W\tsub{t}} \\
+    \text{Dynamische Biegung:} && \sigma\tsub{ba} & = \frac{M\tsub{ba}}{W\tsub{b}}
+\end{align*}
+Die maximale Spannungen werden anhand der maximalen Kr\"afte und Momente berechnet. Da es sich nicht um \textbf{schwellende Momente} handelt, bestehen die maximale Kr\"afte und Momente aus den Summen der jeweiligen Mittelwerte und Amplituden.
+\begin{align*}
+    \text{Zug/Druck:} && F\tsub{zdmax} = F\tsub{zdm} + F\tsub{zda} =  F\tsub{zdm}\\
+    \text{Biegung:} && M\tsub{bmax} = M\tsub{bm} + M\tsub{ba} = M\tsub{ba} \\
+    \text{Torsion:} && M\tsub{tmax} = M\tsub{tm} + M\tsub{ta} = M\tsub{tm} \\
+\end{align*}
+Anhand der obigen Gleichung werden die nach \parencite[Tab. 4]{trag1} maximalen Spannungen berechnet:
+\begin{align*}
+    \text{Maximaler Zug/Druck:} && \sigma\tsub{zdmax} & = \frac{F\tsub{zdmax}}{A} \\
+    \text{Maximale Biegung:} && \sigma\tsub{bmax} & = \frac{M\tsub{bmax}}{W\tsub{b}} \\
+    \text{Maximale Torsion:} && \tau\tsub{tmax} & = \frac{M\tsub{tmax}}{W\tsub{t}}
+\end{align*}
+\ref{tab: wirkende} veranschaulicht die obigen Ergebnisse.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c c}
+        \hline \hline
+        & & \multicolumn{2}{c}{Wirkende Spannungen} & \\
+        Stelle & Beanspruchung & Mittelwert & Amplitude & Maximale Spannung & Einheit\\
+        \hline 
+        \multirow{3}{*}{A}  & Zug/Druck & \zwert{sigma_zdmA} & \zwert{sigma_zdaA} & \zwert{sigma_zdmaxA} & \si{N/mm^2} \\
+                            & Biegung & \zwert{sigma_bmA} & \zwert{sigma_baA} & \zwert{sigma_bmaxA} & \si{N/mm^2}  \\ 
+                            & Torsion & \zwert{tau_tmA} & \zwert{tau_taA} & \zwert{tau_tmaxA} & \si{N/mm^2}  \\
+        \hline
+        \multirow{3}{*}{B}  & Zug/Druck & \zwert{sigma_zdmB} & \zwert{sigma_zdaB} & \zwert{sigma_zdmaxB} & \si{N/mm^2}  \\
+                            & Biegung & \zwert{sigma_bmB} & \zwert{sigma_baB} & \zwert{sigma_bmaxB} & \si{N/mm^2}  \\ 
+                            & Torsion & \zwert{tau_tmB} & \zwert{tau_taB} & \zwert{tau_tmaxB} & \si{N/mm^2} \\
+        \hline
+        \multirow{3}{*}{C}  & Zug/Druck & \zwert{sigma_zdmC} & \zwert{sigma_zdaC} & \zwert{sigma_zdmaxC} & \si{N/mm^2}  \\
+                            & Biegung & \zwert{sigma_bmC} & \zwert{sigma_baC} & \zwert{sigma_bmaxC} & \si{N/mm^2}  \\ 
+                            & Torsion & \zwert{tau_tmC} & \zwert{tau_taC} & \zwert{tau_tmaxC} & \si{N/mm^2}  \\
+        \hline \hline
+    \end{tabular}
+    \caption{Wirkende und maximale Spannungen}
+    \label{tab: wirkende}
+\end{table}

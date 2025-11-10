@@ -1,0 +1,51 @@
+In \parencite[Seiten 369 und 370]{Maschinenelemente} wird die \"Ubersetzung als das Verh\"altnis der kinematischen Eingangsgr\"o\ss{}e zur Ausgangsgr\"o\ss{}e beschrieben. Mit Ber\"ucksichtigung eines Wirkungsgrads von \SI{100}{\%} folgt die ideale Gesamt\"ubersetzung:
+\begin{equation*}
+    i_{\text{ges}} \coloneq \frac{n_{\text{an,1}}}{n_{\text{ab,1}}} = \zwert{i_ges}.
+\end{equation*}
+Die Z\"ahnezahlen der Zahnr\"ader 1 und 3, sowie 2 und 4, sind gleich, woraus folgt, dass 
+\begin{equation*}
+    i\tsub{ges} = \frac{n\tsub{an,1}}{n\tsub{zw,1}}\cdot \frac{n\tsub{zw,1}}{n\tsub{ab,1}}= i\tsub{12}\cdot i\tsub{34} = i\tsub{12}^2 = i\tsub{34}^2 \quad \Rightarrow \quad i_{12} \coloneq i_{34} \coloneq \sqrt{i_{\text{ges}}} = \ztot{i_12}.
+\end{equation*}
+Anhand dieser Eigenschaft werden die idealen \"Ubersetzungen berechnet.
+Ab diesem Punkt werden alle Berechnungen der Dimensionen f\"ur Zahnr\"ader 1 und 3, sowie 2 und 4 gleich betrachtet, da sie die gleichen geometrische Eigenschaften teilen. Nach dem gleichen Grundprinzip wie in \parencite[Seite 370]{Maschinenelemente} gilt f\"ur die Geschwindigkeiten der Radpaarungen:
+\begin{equation*}
+    v_1 = v_2 \quad \Rightarrow \quad
+    r_1\cdot\omega_1  = -r_2\cdot\omega_2 \quad \Rightarrow \quad
+    i_{12}  = -\frac{\omega_1}{\omega_2} = \frac{r_2}{r_1} = \frac{d_2}{d_1}.
+\end{equation*}
+In der Gleichung wird das Minuszeichen verwendet, um die entgegengesetzte Drehrichtung von dem treibenden und getriebenden Zahnrad auszudr\"ucken. Aus \parencite[Seite 388]{Maschinenelemente} mit der Verbindung der obigen Formel folgt f\"ur den Teilkreisdurchmesser $d$ der Zusammenhang:
+\begin{equation*}
+    d = m\ttg \cdot z \quad \Rightarrow \quad i_{12}  = \frac{z_2\cdot m\ttg}{z_1\cdot m\ttg} = \frac{z_2}{z_1} \quad \Rightarrow \quad z_2 = z_1\cdot i_{12} = \ztot{z_2}.
+\end{equation*}
+Die Z\"ahnezahlen d\"urfen keine unvollst\"andigen (nicht-ganzzahligen) Werte annehmen. Zudem muss die Drehzahlabwicklung eingehalten werden, weshalb die berechneten Werte auf die n\"achsth\"ohere ganze Zahl aufgerundet werden. F\"ur die betrachteten F\"alle ergeben sich durch die Rundung die Z\"ahnezahlen 2 und 4 sowie die entsprechende reale Gesamt\"Ubersetzung in folgender Form:
+\begin{equation*}
+    z\tsub{2,real} \coloneq z\tsub{4real} \coloneq \ztot{z_2real} 
+        \quad \Rightarrow \quad 
+    i\tsub{12,real} \coloneq \frac{z\tsub{2,real}}{z_1} =\ztot{i_12real} 
+        \quad \Rightarrow \quad
+    i\tsub{ges,real} \coloneq i\tsub{12,real}^2 = \ztot{i_gesreal}
+\end{equation*}
+Mit \"Anderung der \"Ubersetzungszahl muss sich die Abdrehzahl ver\"andern. Aus diesen Sachverhalt kann die Abweichung berechnet werden.
+\begin{equation*}
+    n_{ab,\text{real}} \coloneq \frac{n\tsub{an,1}}{i\tsub{ges,real}} = \ztot{n_abreal}
+        \quad \Rightarrow \quad
+    \Delta n \coloneq  \frac{n\tsub{ab,real} - n\tsub{ab,1}}{n\tsub{ab,1}} = \ztot{delta_n}\
+\end{equation*}
+\ref{tab: uebersetzung_und_zahn} enth\"alt alle obigen Werte.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c}
+        \hline\hline
+        Gr\"o\ss e & Formel & Wert & Einheit  \\
+        \hline
+        Gesamt\"ubersetzung & $i\tsub{ges}$ & \zwert{i_ges} & -- \\
+        Teil\"ubersetzung & $i_{12}$, $i_{34}$ & \zwert{i_12} & -- \\
+        Reale Gesamt\"ubersetzung & $i_{\text{ges,real}}$ & \zwert{i_gesreal} & -- \\
+        Reale Teil\"ubersetzung & $i_{12,\text{real}}$, $i_{34,\text{real}}$ & \zwert{i_12real} & -- \\
+        Reale Abdrehzahl & $n\tsub{ab,real}$ & \zwert{n_abreal} & $\SI{}{\per\minute}$ \\
+        Abweichung der Abdrehzahl & $\Delta n$ & \zwert{delta_n} & \% \\
+        \hline\hline 
+    \end{tabular}
+    \caption{\"Ubersetzungen und Z\"ahnezahlen}
+    \label{tab: uebersetzung_und_zahn}
+\end{table}

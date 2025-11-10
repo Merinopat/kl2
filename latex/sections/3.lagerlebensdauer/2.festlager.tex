@@ -1,0 +1,60 @@
+F\"ur die Festlager C und F sind die Rillenkugellager \input{additional_files/lagernameC.tex} und \input{additional_files/lagernameF.tex} zu verwenden. Die Berechnungsvorschriften sind der O-Lagerung \"ahnlich, da sie sich unter dem selben Unterabschnitt der Norm befinden. Die in \ref{tab: festlager} dargestellten Werte bilden die Grundlage f\"ur die folgenden Berechnungen. Die Datenbl\"atter sind dem Anhang zu entnehmen.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}  
+        \hline \hline
+        Lager & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline 
+        \multirow{3}{*}{C}& Berechnungsfaktor & $f_0$ & \zwert{f_0C}& --\\
+                & Statische Tragzahl & $C\tsub{0r}$ & \zwert{C_0rC} & \zeinh{C_0rC}\\
+                & Dynamische Tragzahl & $C\tsub{r}$ & \zwert{C_rC} & \zeinh{C_rC}\\
+        \hline 
+        \multirow{3}{*}{F}& Berechnungsfaktor & $f_0$ & \zwert{f_0F} & -- \\
+                & Statische Tragzahl & $C\tsub{0r}$ & \zwert{C_0rF} & \zeinh{C_0rF}\\
+                & Dynamische Tragzahl & $C\tsub{r}$ & \zwert{C_rF} & \zeinh{C_rF}\\
+        \hline \hline
+    \end{tabular}
+    \caption{Parameter der Lager C und F}
+    \label{tab: festlager}
+\end{table}
+Da keine Angaben zu den Weibull-Exponenten vorliegen, müssen die Ergebnisse durch Interpolation ermittelt werden (vgl. \ref{eq: interpolation}). Gemäß den Vorgaben in \parencite[Tab. 3]{lagerleben} hängt das Interpolationskriterium von der relativen Axiallast ab. Diese wird mithilfe des Berechnungsfaktors $f_0$ und der statischen Tragzahl $C\tsub{0r}$ bestimmt. Die relative Axiallast lautet:
+\begin{equation*}
+    \frac{f_0\cdot F\ta}{C\tsub{0r}}
+\end{equation*}
+und betr\"agt f\"ur Lager C und F:
+\begin{equation*}
+    \frac{f\tsub{0C}\cdot F\tsub{aC}}{C\tsub{0rC}} = \zwert{rel_axC} \quad \text{und} \quad \frac{f\tsub{0F}\cdot F\tsub{aF}}{C\tsub{0rF}} = \zwert{rel_axF}.
+\end{equation*}
+Die Interpolation der Weibull-Exponenten anhand der Werte der relativen Axiallast ergibt folgende Ergebnisse für die Festlager C und F:
+\begin{equation*}
+    e\tsub{C} = \zwert{e_C} \quad \text{und} \quad e\tsub{F} = \zwert{e_F}.
+\end{equation*}
+Ab hier sind die Rechenvorschriften wie in \ref{sec: o-lagerung}. Mit den Belastungsverh\"altnissen 
+\begin{equation*}
+    \input{additional_files/belastungsverhaeltnis_lagerlebensdauer_C.tex}
+    \quad \text{und} \quad  
+    \input{additional_files/belastungsverhaeltnis_lagerlebensdauer_F.tex}.
+\end{equation*}
+ergeben sich folgende dynamische Lastfaktoren und Belastungen, siehe \ref{tab: festlager2}.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+         Lager & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+         \hline 
+         \multirow{5}{*}{C} & Relative Axiallast & $\frac{f_0\cdot F\ta}{C\tsub{0r}}$ & \zwert{rel_axC} & -- \\
+                    & Weibull-Exponent & $e$ & \zwert{e_C} & -- \\
+                    & Dynamischer Radiallastfaktor & $X$ & \zwert{X_C} & -- \\
+                    & Dynamischer Axiallastfaktor & $Y$ & \zwert{Y_C} & -- \\
+                    & Dynamische Radiale Belastung & $P\tr$ & \zwert{P_rC} &\zeinh{P_rC} \\
+        \hline 
+        \multirow{5}{*}{F} & Relative Axiallast & $\frac{f_0\cdot F\ta}{C\tsub{0r}}$ & \zwert{rel_axF} & -- \\
+                    & Weibull-Exponent & $e$ & \zwert{e_F} & -- \\
+                    & Dynamischer Radiallastfaktor & $X$ & \zwert{X_F} & -- \\
+                    & Dynamischer Axiallastfaktor & $Y$ & \zwert{Y_F} & -- \\
+                    & Dynamische Radiale Belastung & $P\tr$ & \zwert{P_rF} &\zeinh{P_rF} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Dynamische Gr\"o\ss{}en der Festlager C und F}
+    \label{tab: festlager2}
+\end{table}

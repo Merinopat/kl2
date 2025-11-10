@@ -1,0 +1,35 @@
+Die vorgegebenen Werte f\"ur das Normalmodul $m\tsub{n}$ und den Schr\"agungswinkel $\beta$ haben die Werte 
+\begin{equation*}
+    m_n \coloneq \ztot{m_n}
+        \quad \text{und} \quad
+    \beta \coloneq \ztot{beta}.
+\end{equation*}
+Aus \parencite[Seite 812]{Spura2023} folgt f\"ur das Normalmodul $m\tsub{n}$ und Stirnmodul $m\ttg$ der foglende Zusammenhang:
+\begin{equation*}
+    \frac{m\tsub{n}}{m\tsub{t}} \coloneq \cos\beta
+        \quad \Rightarrow \quad 
+    m_t \coloneq \frac{m_n}{\cos\beta} = \ztot{m_t}.
+\end{equation*}
+Die in \parencite[Seite 813]{Spura2023} angegebenen Formeln zur Bestimmung der Teil-, Kopf-, Fu\ss kreisdurchmesser und Null-Achsabst\"ande wird hier verwendet:
+\begin{align*}
+    d \coloneq m\ttg\cdot z && d\ta \coloneq m\tsub{n}\cdot\left(2 + \frac{z}{\cos\beta}\right) && d\tsub{f} \coloneq d - 2{,}5\cdot m\tsub{n} && a\tsub{d} \coloneq m\ttg\cdot\frac{z_1+z_2}{2}
+\end{align*}
+wobei $h\ta = m\tsub{n}$, $h\tsub{f} = 1{,}25\cdot m\tsub{n}$ und $c = 0{,}25\cdot m\tsub{n}$ gelten. \ref{tab: zahnraedergeometrien} veranschaulicht die Ergebnisse.
+
+\begin{table}[h]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Gr\"o\ss e & Formel & Zahnrad 1 und 3 & Zahnrad 2 und 4 &  Einheit \\
+        \hline
+        Teilkreisdurchmesser & $d$ & \zwert{d_1} & \zwert{d_2} & mm\\
+        Kopfkreisdurchmesser & $d\tsub{a}$ & \zwert{d_1a} & \zwert{d_2a} & mm \\
+        Fu\ss kreisdurchmesser & $d\tsub{f}$ & \zwert{d_1f} & \zwert{d_2f} & mm\\ 
+        Achsabstand & $a\tsub{d}$ & \multicolumn{2}{c}{\zwert{a_12}}& mm \\
+        \hline\hline 
+        %\hline \hline
+        % Gr\"o\ss e & Formel & \multicolumn{2}{|c|}{Zwischen Rad 1 und 2, sowie Rad 3 und 4} & Einheit\\ \hline
+    \end{tabular}
+    \caption{Zahnr\"adergeometrien}
+    \label{tab: zahnraedergeometrien}
+\end{table}

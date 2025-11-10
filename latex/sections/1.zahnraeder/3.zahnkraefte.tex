@@ -1,0 +1,29 @@
+In \parencite[Seiten 373 und 374]{Maschinenelemente} ist der Zusammnehang zwischen dem Wirkungsgrad, Moment und Leistung zu finden. Der Wirkunsgrad $\eta$ hat den Wert 100\%, weshalb keine Verluste auftreten. Es folgt, dass
+\begin{equation*}
+    M\tsub{ab} \coloneq \frac{P\tsub{ab}}{2\pi n\tsub{ab, real}} = \ztot{M_ab} \quad \Rightarrow \quad M\tsub{ab} \coloneq -\eta\cdot i\tsub{ges,real}\cdot M\tsub{an} \quad \Rightarrow \quad M\tsub{an} \coloneq -\frac{M\tsub{ab}}{i\tsub{ges,real}} = \ztot{M_an},
+\end{equation*}
+wobei die Abtriebsleistung $P\tsub{ab}$ 30 kW betr\"agt. Im weiteren Verlauf werden nur die Betr\"age der Momente betrachtet, somit hebt sich das Minuszeichen auf und es wird mit positiven Gr\"o\ss{}en gerechnet. Nach \parencite[Seite 812]{Spura2023} weisen der Schr\"agungswinkel $\beta$, Normaleingriffswinkel $\alpha\tsub{n}$ und Stirneingriffswinkel $\alpha\tsub{t}$ die folgenden Eigenschaften auf:
+\begin{equation*}
+    \cos\beta \coloneq \frac{\tan\alpha\tsub{n}}{\tan\alpha\tsub{t}} \quad \Rightarrow \quad \alpha_t \coloneq \arctan\left( \frac{\tan\alpha\tsub{n}}{\cos\beta} \right) = \ztot{alpha_t},
+\end{equation*}
+wobei $\alpha\tsub{n}=\ztot{alpha_n}$. In \parencite[Seiten 832 und 833]{Spura2023} sind die Kr\"afte an Schr\"ag-Stirnradpaaren beschrieben. Zu diesen z\"ahlen die Axial-, Radial- und Tangentialkr\"afte. Es ist zu beachten, dass in diesem Dokument die Zahnkr\"afte anders als in der Literatur bezeichnet sind -- die Zahnkr\"afte haben, gem\"a\ss{} dem Wechselwirkungsprinzips, den gleichen Betrag, jedoch andere Wirkungsrichtungen. Aus diesem Grund wird auf die Konvention der Benennung aller Kr\"afte mit dem Symbol $F$ und entsprechenden Komponenten- und numerischen Indizes verzichtet. Stattdessen werden die Zahnkr\"afte zur Vereinfachung der Darstellung einheitlich mit den Symbolen $G$ und $H$ bezeichnet, wobei  $G$ f\"ur das Zahnradpaar 1 und 2 und $H$ f\"ur das Zahnradpaar 3 und 4 steht.
+\begin{align*}
+    \text{Tangentialkraft:} && G\ttg&\coloneq\frac{2}{d_1}\cdot M\tsub{an} = \ztot{G_t} && H\ttg\coloneq\frac{2}{d_4}\cdot M\tsub{ab} = \ztot{H_t}\\
+    \text{Radialkraft:} && G\tr &\coloneq G\ttg\cdot\tan\alpha\ttg = \ztot{G_r} && H\tr \coloneq H\ttg\cdot\tan\alpha\ttg = \ztot{H_r} \\
+    \text{Axialkraft:} && G\ta &\coloneq G\ttg\cdot\tan\beta = \ztot{G_a} && H\ta \coloneq H\ttg\cdot\tan\beta = \ztot{H_a}
+\end{align*}
+Von Bedeutung ist die Eigenschaft des Stirneingriffswinkels $\alpha\ttg$, da dieser in die Berechnung der Radialkraft einflie\ss{}t. Die Ergebnisse sind in \ref{tab: zahnradpaarkraefte} abgebildet.
+\begin{table}[h]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline 
+         Gr\"o\ss{}e & Index & Zahnradpaar 1 und 2 & Zahnradpaar 3 und 4 & Einheit \\
+         \hline 
+         Axialkraft & $\text{a}$ & \zwert{G_a} & \zwert{H_a} & \zeinh{G_a} \\
+         Radialkraft & $\text{r}$ & \zwert{G_r} & \zwert{H_r} & \zeinh{G_r} \\
+         Tangentialkraft & $\text{t}$ & \zwert{G_t} & \zwert{H_t} & \zeinh{G_t}\\
+         \hline \hline
+    \end{tabular}
+    \caption{Zahnradpaarkr\"afte}
+    \label{tab: zahnradpaarkraefte}
+\end{table}

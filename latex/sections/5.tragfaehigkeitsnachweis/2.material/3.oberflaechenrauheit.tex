@@ -1,0 +1,23 @@
+Der Obrefl\"achenrauheiteinflussfaktor ber\"ucksichtigt die Einfl\"usse der Rauheiten auf die \"ortlichen Spannungen. Gem\"a\ss{} \parencite[Gl. (18) und (19)]{trag2} lauten die Einflussfaktoren f\"ur Zug/Druck, Biegung und Torsion folgend:
+\begin{align*}
+    \text{Zug/Druck und Biegung:} && K_{\text{F}\sigma} & = 1 - 0{,}22 \cdot \log \left(\frac{Rz}{\si{\micro\meter}}\right)\cdot \left( \log\left(\frac{\sigma\tsub{B}\left(d\right)}{20\si{N/mm^2}}\right) - 1 \right), \\
+    \text{Torsion:} && K_{\text{F}\tau} & = 0{,}575\cdot K_{\text{F}\sigma} + 0{,}425.
+\end{align*}
+Die Zugfestigkeit $\sigma\tsub{B}(d)$ entspricht den Werten aus \ref{tab: technologischer_groesseneinflussfaktor} und die gemittelte Rautiefe der Wellen  $R\tsub{Z}$ betr\"agt \ztot{Rz}. Dabei ist zu beachten, dass die Zugfestigkeiten
+\begin{equation*}
+    \sigma\tsub{B}\left(d\right) \leq \SI{2000}{N/mm^2}
+\end{equation*}
+sein m\"ussen. \ref{tab: einflussfaktor_oberflaechenrauheit} veranschaulicht die Werte f\"ur die jeweilige Stelle und Belastung.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c}
+        \hline \hline
+        Zug/Druck & Biegung & Torsion & Einheit \\ 
+        \hline 
+        \zwert{K_FsigmaAzd} & \zwert{K_FsigmaAb} & \zwert{K_FtauAb} & -- \\
+        \hline \hline 
+    \end{tabular}
+    \caption{Einflussfaktor der Oberfl\"achenrauheit $K_{\text{F}\sigma,\tau}$}
+    \label{tab: einflussfaktor_oberflaechenrauheit}
+\end{table}
+F\"ur alle Stellen ist der Einflussfaktor der Oberfl\"achenrauheit gleich.

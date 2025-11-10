@@ -1,0 +1,18 @@
+Das resultierende Biegemoment wird anhand 
+\begin{equation*}
+    M\tsub{b}\left(x\right) = \sqrt{ M\tsub{y}\left(x\right)^2 + M\tsub{z}\left(x\right)^2 }
+\end{equation*}
+berechnet. Somit folgt, dass
+\begin{equation} \label{eq: biegemoment}
+    M\tsub{b} = \left\{ \begin{array}{l l}
+         \sqrt{ M\tsub{by1}^2 + M\tsub{bz1}^2 }, &  x \in \left[0\si{mm}; \ztot{l_an1}\right[ \\
+         \sqrt{ M\tsub{by2}^2 +  M\tsub{bz2}^2}, &  x \in \left[\ztot{l_an1}; \ztot{l_an2}\right]
+    \end{array} \right.
+\end{equation}
+\ref{fig: biegemoment} veranschaulicht den Biegemomentenverlauf der Antriebswelle. Die Biegung beginnt erst bei \SI{50}{mm} und endet bei \SI{150}{mm}, weshalb das Biegemoment außerhalb dieses Bereichs null ist.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.9\linewidth]{images/momentenverlauf.png}
+    \caption{Biegemomentenverlauf der Welle 1}
+    \label{fig: biegemoment}
+\end{figure}

@@ -1,0 +1,29 @@
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{images/abtriebswelle.jpg}
+    \caption{Mechanisches Ersatzmodell der Abtriebswelle}
+    \label{fig: Abtriebswelle}
+\end{figure}
+\ref{fig: Abtriebswelle} zeigt das mechanische Ersatzmodell der Abtriebswelle. Das Abtriebsmoment ist am rechten Wellenende eingezeichnet. Die Welle-in-Welle-Lagerung E, welche als Loslager dient, ist zwar nicht exakt am Ursprung der Welle, aber in dessen unmittelbarer N\"ahe dargestellt. Das Festlager F befindet sich auf der rechten Seite der Welle. Die Kraftabst\"ande betragen:
+\begin{equation*}
+    l\tsub{ab1} = \ztot{l_ab1} \quad \text{und} \quad l\tsub{ab2} = \ztot{l_ab2}.
+\end{equation*}
+Zwischen den Lagern wirken die Kr\"afte des Zahnrads 4. Das Momentengleichgewicht am Punkt E f\"uhrt zu folgenden Ergebnissen:
+\begin{align*}
+    \sum\Vec{M}\tsup{(E)}: && \myvec{l\tsub{ab1} \\ -\frac{d_4}{2}\\ 0}\times\myvec{H\ta \\ H\tr \\ -H\ttg} + \myvec{l\tsub{ab2} \\ 0 \\ 0}\times\myvec{-F\tx \\ -F\ty \\ F\tz} + \myvec{-M\tsub{ab} \\ 0 \\ 0} &= \Vec{0} \\
+        && \myvec{ \frac{d_4}{2} \cdot H\ttg \\ l\tsub{ab1} \cdot H\ttg \\ l\tsub{ab1} \cdot H\tr + \frac{d_4}{2} \cdot H\ta} + \myvec{0 \\ -l\tsub{ab2} \cdot F\tz \\ - l\tsub{ab2} \cdot F\ty} + \myvec{-M\tsub{ab} \\ 0 \\ 0} & = \Vec{0}
+\end{align*}
+Anhand der obigen Gleichung werden die in y und z-Richtung wirkende Reaktionskr\"afte des Lagers F bestimmt:
+\begin{equation*} 
+    F\ty = \frac{2 \cdot l\tsub{ab1} \cdot H\tr + d_4 \cdot H\ta }{ 2\cdot l\tsub{ab2} } = \ztot{F_y}
+    \quad \text{und} \quad 
+    F\tz = \frac{l\tsub{ab1}}{l\tsub{ab2}}\cdot H\ttg = \ztot{F_z}.
+\end{equation*}
+Das Kr\"aftegleichgewicht erm\"glicht die Bestimmung der Kr\"afte des Lagers E, indem:
+\begin{align*}
+    \sum\Vec{F}: && \myvec{0\\ E\ty \\ E\tz } + \myvec{ H\ta \\ H\tr \\ -H\ttg } + \myvec{ -F\tx \\ - F\ty \\ F\tz } &= \Vec{0}
+\end{align*}
+Aus den Gleichungen folgen die Kr\"afte des Loslagers E, sowie die in x-Richtung wirkende Kraft des Lagers F. 
+\begin{equation*}
+    F\tx = H\ta = \ztot{F_x}, \quad E\ty = F\ty - H\tr = \ztot{E_y} \quad \text{und} \quad E\tz = - F\tz + H\ttg = \ztot{E_z}.
+\end{equation*}

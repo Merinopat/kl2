@@ -1,0 +1,25 @@
+Der Nachweis ist in \parencite[Abs. 4]{trag1} beschrieben. Die Sicherheit gegen Dauerbruch ist \parencite[Gl. (2)]{trag1} zu entnehmen, sie lautet:
+\begin{equation} \label{eq: sicherheit_dauerbruch}
+    S = \frac{1}{ \sqrt{ \left( \frac{\sigma\tsub{zda}}{\sigma\tsub{zdADK}} + \frac{\sigma\tsub{ba}}{\sigma\tsub{bADK}}\right)^2 + \left( \frac{\tau\tsub{ta}}{\tau\tsub{tADK}} \right)^2 } }
+\end{equation}
+Für Stelle A ist kein Nachweis zu führen, da sie keiner dynamischen Belastung unterliegt. Ab hier wird auf Indizes der Stellen verzichtet, da nur die Kritische Stelle B \iffalse \input{} \fi betrachtet wird. Offensichtlich, ist Stelle B nur auf dynamische Biegung beansprucht, somit kann die Formel \ref{eq: sicherheit_dauerbruch} umgewandelt werden, laut \parencite[Gl. (3)]{trag1} gelte:
+\begin{equation} \label{eq: sicherhiet_dauerbruch_biegung}
+    S = \frac{\sigma\tsub{bADK}}{\sigma\tsub{ba}} 
+\end{equation}
+Die wirkenden Spannungen sind \ref{sec: wirkende_spannungen} zu entnehmen. Die Gestaltfestigkeit $\sigma\tsub{bADK}$ ist nach \parencite[Abs. 4.3]{trag1} zu berechnen.
+
+\subsubsection{Gestaltfestigkeiten}
+    \input{sections/5.tragfaehigkeitsnachweis/5.dauerbruch/1.gestaltfestigkeit.tex}
+
+\subsubsection{Einflussfaktoren der Mittelspannungsempfindlichkeit}
+    \input{sections/5.tragfaehigkeitsnachweis/5.dauerbruch/2.einflussfaktoren.tex}
+
+
+\subsubsection{Vergleichsmittelspannungen}
+    \input{sections/5.tragfaehigkeitsnachweis/5.dauerbruch/3.vergleichsmittelspannung.tex}
+
+\subsubsection{Fallunterscheidung}
+    \input{sections/5.tragfaehigkeitsnachweis/5.dauerbruch/4.ertragbare.tex}
+
+\subsubsection{Sicherheit gegen Dauerbruch}
+    \input{sections/5.tragfaehigkeitsnachweis/5.dauerbruch/5.sicherheit.tex}

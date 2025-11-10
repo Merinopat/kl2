@@ -1,0 +1,32 @@
+\ref{fig: antriebswelle} zeigt das mechanische Ersatzmodell der Antriebswelle. Das Antriebsmoment wirkt am linken Wellenende und verursacht dort die Torsion. Die Lager A und B, die nahe beieinanderliegen und gemeinsam das O-Lager bilden, befinden sich im mittleren Bereich der Welle. Auf derselben Querachse, weiter rechts, wirken die Kr\"afte aus der Welle-in-Welle-Lagerung des Lagers E. Unterhalb dieses Lagers sind die Kr\"afte des linksverzahnten Zahnrads 1 dargestellt. Die L\"angen betragen:
+\begin{equation*}
+    l\tsub{an1} = \ztot{l_an1} \quad \text{und} \quad l\tsub{an2} = \ztot{l_an2}.
+\end{equation*}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{images/antriebswelle.jpg}
+    \caption{Mechanisches Ersatzmodell der Antriebswelle}
+    \label{fig: antriebswelle}
+\end{figure}
+Aus dem Momentengleichgewicht um Punkt A ergeben sich folgende Gleichungen:
+\begin{align*}
+    \sum\Vec{M}\tsup{(A)}: && \myvec{M\tsub{an} \\ 0 \\ 0} + \myvec{l\tsub{an1} \\0\\0}\times\myvec{ B\tx \\ -B\ty \\ B\tz}  + \myvec{l\tsub{an2} \\0\\0}\times\myvec{0 \\ -E\ty\\ -E\tz} + \myvec{l\tsub{an2} \\-\frac{d_1}{2}\\0}\times\myvec{-G\ta \\ G\tr \\ G\ttg} & = \Vec{0} \\
+        && \myvec{ M\tsub{an} \\ 0 \\ 0} + \myvec{ 0 \\ - l\tsub{an1} \cdot B\tz \\ - l\tsub{an1} \cdot B\ty}  + \myvec{ 0 \\ l\tsub{an2} \cdot E\tz \\ - l\tsub{an2} \cdot E\ty} + \myvec{ - \frac{d_1}{2} \cdot G\ttg \\ - l\tsub{an2} \cdot G\ttg \\ l\tsub{an2} \cdot G\tr -\frac{d_1}{2} \cdot G\ta} & = \Vec{0}
+\end{align*}
+Die Kr\"afte in y- und z-Richtung des Lagers B betragen:
+\begin{equation*}
+    B\ty = \frac{l\tsub{an2}}{l\tsub{an1}}\cdot\left(G\tr - E\ty\right) - \frac{d_1}{l\tsub{an1}}\cdot\frac{G\ta}{2} = \ztot{B_y} \quad \text{und} \quad B\tz = \frac{l\tsub{an2}}{l\tsub{an1}}\cdot\left(E\tz - G\ttg\right) = \ztot{B_z}.
+\end{equation*}
+Aus dem Kr\"aftegleichgewicht gilt:
+\begin{align*}
+    \sum\Vec{F}: && \myvec{-A\tx \\ -A\ty \\ -A\tz} + \myvec{ B\tx \\ -B\ty \\ B\tz} + \myvec{0 \\ -E\ty\\ -E\tz} + \myvec{ -G\ta \\ G\tr \\ G\ttg} & = \Vec{0} \\
+\end{align*}
+Aus den obigen Gleichung sind alle nicht axiale Kr\"afte bestimmbar.
+\begin{equation*}
+    A\ty = G\tr - B\ty - E\ty = \ztot{A_y} \quad \text{und} \quad A\tz = B\tz - \left( E\tz - G\ttg \right) = \ztot{A_z} 
+\end{equation*}
+Ein Teil der Lagerkr\"afte wurde bereits bestimmt. Aus dem axialen Kr\"aftegleichgewicht ergibt sich:
+\begin{equation*}
+        G\ta = -A\tx + B\tx.
+\end{equation*}
+Da es sich bei den Lagerungen A und B jedoch um eine angestellte Lagerung handelt, erfolgt die vollst\"andige Berechnung der Lagerkr\"afte in den folgenden Abschnitten.

@@ -1,0 +1,15 @@
+Die Berechnung des \"uberschl\"agigen Wellendurchmesser f\"ur Biegung und Torsion folgt nach \parencite[S. 494]{niemann2019}. Aus \parencite[Tab 17.1]{niemann2019} folgt die zul\"assige Torsionsschubspannung $\sigma\tsub{b zul}$:
+\begin{equation*}
+    \sigma\tsub{b zul} = \frac{\sigma\tsub{W}}{S} = \ztot{sigma_bzul}
+\end{equation*}
+Aus dem Biegewiderstandsmoment und in der statischen Torsion befindende Vergleichsmoment ist der Mindestwellendurchmesser zu entnehmen.
+\begin{equation*}
+    W\tsub{b} = \frac{\pi}{32}\cdot d^3 \quad\text{und}\quad M\tsub{v} = \sqrt{M\tsub{b}^2 + 0{,}4\cdot T^2} \quad \Rightarrow \quad d = 2{,}17\cdot\sqrt[3]{\frac{M\tsub{v}}{\sigma\tsub{b zul}}}
+\end{equation*}
+Zu beachten ist, dass die Torsion in diesem Abschnitt derjenigen von Welle 1 entspricht (vgl. \ref{tab: torsionsmomente}). \ref{fig: mindestwellendurchmesser} zeigt den Verlauf des Mindestwellendurchmessers. Zwischen den Positionen \SI{50}{mm} und \SI{150}{mm} ist die Welle auf Biegung belastet, während die statische Torsion vom Wellenanfang bis zur Stelle \SI{150}{mm} wirkt.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{images/mindestwellendurchmesser.png}
+    \caption{Mindestwellendurchmesserverlauf der Welle 1}
+    \label{fig: mindestwellendurchmesser}
+\end{figure}

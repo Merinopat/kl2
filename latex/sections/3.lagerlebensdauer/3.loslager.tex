@@ -1,0 +1,30 @@
+F\"ur die Loslager D und E sind Rollenlager \input{additional_files/lagernameD} und \input{additional_files/lagernameE} geeignet, da sie nur radiale Kr\"afte aufnehmen. \parencite[Seite 23]{lagerleben} zufolge handelt sich in diesem Fall nur um radiale Belastung,
+\iffalse
+weshalb die Belastungsfaktoren die Werte
+\begin{align*}
+    X\tsub{C} = \zwert{X_C} & \quad \text{und} \quad Y\tsub{C} = \zwert{Y_C}, \\
+    X\tsub{D} = \zwert{X_D} & \quad \text{und} \quad Y\tsub{D} = \zwert{Y_D}.
+\end{align*}
+Aus den obigen Schlussfolgerungen ergibt sich, dass die dynamische \"aquivalente Radiallast nur unter rein radialer Belastung steht, 
+\fi
+so dass
+\begin{equation*}
+    P\tr = F\tr.
+\end{equation*}
+\ref{tab: loslager} veranschaulicht die Parameter und Radiale Belastungen der Loslager.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Lager & Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline 
+        \multirow{2}{*}{D} & Dynamische Tragzahl & $C\tr$ & \zwert{C_rD} &\zeinh{C_rD} \\
+                & Dynamische Radiale Belastung & $P\tr$ & \zwert{P_rD} &\zeinh{P_rD} \\
+        \hline 
+        \multirow{2}{*}{E} & Dynamische Tragzahl & $C\tr$ & \zwert{C_rE} &\zeinh{C_rE} \\
+                & Dynamische Radiale Belastung & $P\tr$ & \zwert{P_rE} &\zeinh{P_rE} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Parameter und Dynamische Gr\"o\ss{}en der Loslager D und E}
+    \label{tab: loslager}
+\end{table}

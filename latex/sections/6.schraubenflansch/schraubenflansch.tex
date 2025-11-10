@@ -1,0 +1,63 @@
+Die Berechnung des Schraubenflansches erfolgt nach \parencite{vdi}. Die Berechnungen folgen exemplarisch f\"ur alle Schrauben. Die vorhandenen Werte sind \ref{tab: schraubenflansch} zu entnehmen.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c}
+        \hline \hline
+        Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline
+        Grenzfl\"achenpressung & $p\tsub{G}$ & \zwert{p_G} & \SI{}{N/mm^2}\\
+        E-Modul Schraube & $E\tsub{S}$ & \zwert{E_S} & \zeinh{E_S}\\
+        E-Modul Platte & $E\tsub{P}$ & \zwert{E_P} & \zeinh{E_P}\\
+        Anziehfaktor & $\alpha\tsub{A}$ & \zwert{alpha_A} & \zeinh{E_P}\\
+		Gemittelte Rautiefe Trennfugen & $R\tsub{zS}$ & $\zwert{R_zS}$ & $\zeinh{R_zS}$ \\
+        Winkel Ersatzverformungskegel & $\phi$ & \zwert{n} & -- \\
+        Krafteinleitungsfaktor & $n$ & \zwert{n} & -- \\
+        Klemml\"ange Anschlussplatte  & $l\tsub{k}$ & \zwert{l_k} & \zeinh{l_k}\\
+        Reibungszahl Trennfuge & $\mu\tsub{Tmin}$ & \zwert{mu_Tmin} & -- \\
+        Reibungszahl Gewinde & $\mu\tsub{G}$ & \zwert{mu_G} & --\\
+        Ausnutzung Streckgrenze & $\nu$ & \zwert{nu} & \% \\
+        \hline \hline
+    \end{tabular}
+    \caption{Vorgegebene Parameter des Schraubenflansches}
+    \label{tab: schraubenflansch}
+\end{table}
+Es handelt sich um eine Schraube der Klasse A: M8x30 - 8.8, siehe \parencite{schraube}, das aus dem Material GJS-600 besteht. Die geometrischen Werte der Schraube stammen aus \parencite[S. 8]{schraube}.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c}
+        \hline \hline
+        Gr\"o\ss{}e & Formel & Wert & Einheit \\
+        \hline
+        Anzahl Schraubverbindungen & $i$ & \zwert{i} & -- \\
+        Schraubendurchmesser & $d$ & \zwert{d} & \zeinh{d} \\
+        Kleinste Querschnittsfl\"ache & $A_0$ & \zwert{A_0} & \SI{}{mm^2} \\
+        Auflageaußendurchmesser & $d\tsub{W}$ & \zwert{d_W} & \zeinh{d_W} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Geometrische Werte der Schraube M8x30 - 8.8}
+    \label{tab: }
+\end{table}
+Die Festigkeitsklasse $R\tsub{p02, min}$ ist nach \parencite[Tab. 3]{eigenschaft}. Da es sich um eine M8 Schraube handelt, gilt:
+\begin{equation*}
+    R\tsub{p02,min} = 8\cdot 8 \cdot \SI{10}{N/mm^2} = \ztot{R_p02min}
+\end{equation*}
+Der Ersatzau\ss{}endurchmesser $D\tsub{A}$ betr\"agt \ztot{D_A_SF}.
+
+\subsection{Erforderliche Klemmkraft}
+    \input{sections/6.schraubenflansch/1.klemmkraft.tex}
+
+\subsection{Schraubennachgiebigkeit}
+    \input{sections/6.schraubenflansch/2.schraubennachgiebigkeit.tex}
+
+\subsection{Plattennachgiebigkeit}
+    \input{sections/6.schraubenflansch/3.plattennachgiebigkeit.tex}
+
+\subsection{Vorspannkraftverluste}
+    \input{sections/6.schraubenflansch/4.vorspannkraefte.tex}
+
+\subsection{Sicherheit gegen Gleiten}
+    \input{sections/6.schraubenflansch/gleiten.tex}
+
+\subsection{Sicherheit gegen Fl\"achenpressung}
+
+    \input{sections/6.schraubenflansch/pressung.tex}

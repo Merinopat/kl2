@@ -1,0 +1,58 @@
+Die in dem Pr\"ufstandgetriebe verbaute Lager sollen nun auf Lagerlebensdauerwert gepr\"uft werden. Die Berechnungen richten sich nach \parencite{lagerleben}. Für die Berücksichtigung der Zeitanteile werden die Berechnungsvorschriften von \parencite{schaeffler} verwendet, um eine genauere Lebensdauerwert, der in den betriebswirtschaftlichen Unternehmen \"ublicherweise gestattet. Die Zeitanteile des ersten Ganges betr\"agt 10\%, und des Leergangs 90\%. Der Lebensdauerbeiwert der Lager und die Zuverl\"assigkeit von 99\% sind gegeben. Es fehlen die Drehzahlen der jeweiligen Wellen. In \ref{tab: zahnraeder_eingang} und \ref{tab: uebersetzung_und_zahn} sind sowohl die Antriebs- als auch die Abtriebsdrehzahlen angegeben. Ab diesem Punkt wird anstelle des Begriffs „reelle Abtriebsdrehzahl“ nur noch „Abtriebsdrehzahl“ verwendet. Die fehlende Drehzahl der Zwischenwelle, auch Zwischendrehzahl, wird anhand der gesamten \"Ubersetzung berechnet.
+\begin{equation*}
+    n\tsub{zw1}= -i\tsub{12real}\cdot n\tsub{an1} = \ztot{n_zw1}
+\end{equation*}
+Im Leergang sind alle Wellen im Stillstand. Somit sind die Drehzahlen aller Wellen im zweiten Gang gleich 0. Zus\"atzlich sind die \"aquivalenten Drehzahlen $n$ nach \parencite{schaeffler} ben\"otigt. Diese sind Bestandteil bei Ermittlung der nominellen Lebensdauer, siehe \ref{sec: nominelle}
+\begin{equation*}
+    n = q_1\cdot n_1 + q_2\cdot n_2 + \cdots + q_z\cdot n_z, 
+\end{equation*}
+wobei $n_i$ die stufenweise ver\"anderbaren Drehzahlen darstellen und $q$ die Zeitanteile in Prozenten sind. \ref{tab: werte_lagerlebensdauer} enth\"alt alle oben erw\"ahnten Gr\"o\ss{}en. Die Berechnungen werden zun\"achst in 3 Unterabschnitte, die sich mit der Berechnung der radialen Belastung nach jeder Lagerart beschafft. Danach folgen die Anpassung nach \parencite{schaeffler}, sowie die Berechnungen der Lagerlebensdauer.
+Wichtig ist hier die Interpolationsformel zu erw\"ahnen, sie lautet:
+\begin{equation} \label{eq: interpolation}
+    x = x_1 + \frac{y_1 - y}{y_2-y_1}\cdot\left(x_2-x_1\right)
+\end{equation}
+Wobei $x$ die gesuchte Variable bezeichnet, w\"ahrend $y$ die vorgegebene Interpolationsgr\"o\ss{}e ist und die restlichen die oberen und unteren Werte der jeweiligen Gr\"o\ss{}en sind.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c}
+        \hline \hline
+         Gr\"o\ss{}e& Formel & Wert & Einheit \\
+         \hline
+         Zeitanteil Gang 1 & $q\tsub{an1}$ & 10 & \% \\
+         Zeitanteil Gang 2 & $q\tsub{an2}$ & 90 & \% \\
+         Lebensdauerbeiwert & $\alpha\tsub{ISO}$ & 1 & --\\
+         Zuverl\"assigkeit & -- & 99 & \% \\
+         Antriebsdrehzahl & $n\tsub{an1}$ & \zwert{n_an1} & \si{\per\minute} \\
+         Zwischendrehzahl & $n\tsub{zw1}$ & \zwert{n_zw1} & \si{\per\minute} \\
+         Abtriebsdrehzahl & $n\tsub{ab1}$ & \zwert{n_abreal} & \si{\per\minute} \\
+         \"Aquivalente Antriebsdrehzahl & $n\tsub{an}$ & \zwert{n_an} & \si{\per\minute} \\
+         \"Aquivalente Zwischendrehzahl & $n\tsub{zw}$ & \zwert{n_zw1} & \si{\per\minute} \\
+         \"Aquivalente Abtriebsdrehzahl & $n\tsub{ab}$ & \zwert{n_ab} & \si{\per\minute} \\
+         \hline \hline
+    \end{tabular}
+    \caption{Eingangsdaten zur Berechnung der Lagerlebensdauer}
+    \label{tab: werte_lagerlebensdauer}
+\end{table}
+\textbf{Bemerkung:} Ab hier wird der Index $n\tsub{ab,1}$ f\"ur den Wert $n\tsub{ab,real}$, siehe \ref{tab: uebersetzung_und_zahn}, verwendet.
+\subsection{Angestellte Lagerung} \label{sec: o-lagerung}
+
+    \input{sections/3.lagerlebensdauer/1.o-lagerung.tex}
+
+\subsection{Festlager} \label{sec: festlager}
+
+    \input{sections/3.lagerlebensdauer/2.festlager.tex}
+
+\subsection{Loslager} \label{sec: loslager}
+
+    \input{sections/3.lagerlebensdauer/3.loslager.tex}
+
+\subsection{Ber\"ucksichtigung der Zeitanteile} \label{sec: schaeffler}
+    \input{sections/3.lagerlebensdauer/4.zeitanteile.tex}
+
+\subsection{Nominelle Lebensdauer} \label{sec: nominelle}
+
+    \input{sections/3.lagerlebensdauer/5.nominel.tex}
+
+\subsection{Erweiterte Lebensdauer}
+
+    \input{sections/3.lagerlebensdauer/6.erweitert.tex}

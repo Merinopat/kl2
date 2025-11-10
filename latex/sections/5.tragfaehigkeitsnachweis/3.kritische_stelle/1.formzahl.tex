@@ -1,0 +1,53 @@
+Die allgemeine Formel zur Berechnung der Formzahl $\alpha_{\sigma,\tau}$ gem\"a\ss{} \parencite[Gl. (9)]{trag2} lautet
+\begin{equation*}
+    \alpha_{\sigma,\tau} = 1 + \frac{1}{ \sqrt{ A \cdot \frac{r}{t} + 2 \cdot B \cdot \frac{r}{d} \cdot \left( 1 + 2 \cdot \frac{r}{d} \right)^2 + C \cdot \left( \frac{r}{t} \right)^z \cdot \frac{d}{D} } }.
+\end{equation*}
+Damit die obige Gleichung gilt, m\"ussen die folgenden Bedingungen erf\"ullt sein:
+\begin{equation*}
+    \frac{r}{t} \geq 0{,}03, \quad \frac{d}{D} \leq 0{,}98 \quad \text{und} \quad \alpha_{\sigma,\tau} \leq 6.
+\end{equation*}
+Die Werte f\"ur die geometrischen Verh\"altnisse der Stellen A, B und C sind in \ref{tab: geometrie_formzahl} enthalten.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Gr\"o\ss{}e & A & B & C & Einheit \\
+        \hline
+        $r/t$ &  \zwert{rt_A} & \zwert{rt_B} & \zwert{rt_C} & -- \\ 
+        $d/D$ &  \zwert{Delta_A} & \zwert{Delta_B} & \zwert{Delta_C} & -- \\
+        \hline \hline
+    \end{tabular}
+    \caption{Geometrische Bedingungen der Formzahlen}
+    \label{tab: geometrie_formzahl}
+\end{table}
+Die geometrischen Bedingungen sind erf\"ullt. Die Formzahlkonstanten $A$, $B$, $C$ und der Exponent $z$ sind \parencite[Tab. 3]{trag2} zu entnehmen. Stellen A, B und C geh\"oren zu den Abs\"atzen, somit sind die Konstanten f\"ur alle Stellen gleich. \ref{tab: formzahlkonstanten} veranschaulicht die Ergebnisse der Formzahlkonstanten.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Konstante & Zug/Druck & Biegung & Torsion & Einheit \\
+        \hline
+        A & \zwert{A_Azdconst} & \zwert{A_Abconst} & \zwert{A_Atconst} & -- \\
+        B & \zwert{B_Azdconst} & \zwert{B_Abconst} & \zwert{B_Atconst} & -- \\
+        C & \zwert{C_Azdconst} & \zwert{C_Abconst} & \zwert{C_Atconst} & -- \\
+        z & \zwert{z_Azdconst} & \zwert{z_Abconst} & \zwert{z_Atconst} & -- \\
+        \hline \hline
+    \end{tabular}
+    \caption{Formzahlkonstanten der Stellen A, B und C}
+    \label{tab: formzahlkonstanten}
+\end{table}
+Die daraus folgenden Formzahlen sind \ref{tab: formzahlen} zu entnehmen. Alle Formzahlen sind kleiner als 6, somit sind alle Bedingungen erf\"ullt.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Stelle & Zug/Druck & Biegung & Torsion & Einheit \\ 
+        \hline 
+        A & \zwert{formzahl_Azd} & \zwert{formzahl_Ab} & \zwert{formzahl_At} & -- \\
+        B & \zwert{formzahl_Bzd} & \zwert{formzahl_Bb} & \zwert{formzahl_Bt} & -- \\
+        C & \zwert{formzahl_Czd} & \zwert{formzahl_Cb} & \zwert{formzahl_Ct} & -- \\
+        \hline \hline 
+    \end{tabular}
+    \caption{Formzahlen der Stellen A, B und C}
+    \label{tab: formzahlen}
+\end{table}

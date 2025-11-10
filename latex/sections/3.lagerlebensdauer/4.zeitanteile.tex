@@ -1,0 +1,24 @@
+F\"ur die Berechnung der Zeitanteile 
+Die Belastung und Drehzahl ver\"andern sich stufenweise mit den Zeitanteilen und Drehzahlen gelistet in \ref{tab: werte_lagerlebensdauer}. Aus den \"Aquivalenten Betriebswerten von \parencite{schaeffler} wird die Formel f\"ur die \"aquivalente Lagerbelastung vorgehoben.
+\begin{equation*}
+    P = \sqrt[p]{ \frac{ \frac{1}{\alpha_{\text{ISO }i}} \cdot q_i\cdot n_i\cdot F_i^p + \cdots + \frac{1}{\alpha_{\text{ISO }z}} \cdot q_z\cdot n_z\cdot F_z^p }{ q_i\cdot n_i + \cdots + q_z\cdot n_z  } } 
+\end{equation*}
+Zu beachten ist der Lebensdauerexponent $p$, welcher bei Rollenlagern den Wert $10/3$ und bei Kugellagern $3$ aufnimmt. 
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c}
+        \hline \hline
+        Lager & Wert & Einheit \\
+        \hline 
+        A & \zwert{P_A} & \zeinh{P_A} \\
+        B & \zwert{P_B} & \zeinh{P_B} \\
+        C & \zwert{P_C} & \zeinh{P_C} \\
+        D & \zwert{P_D} & \zeinh{P_D} \\
+        E & \zwert{P_E} & \zeinh{P_E} \\
+        F & \zwert{P_F} & \zeinh{P_F} \\
+        \hline \hline
+    \end{tabular}
+    \caption{\"Aquivalente Lagerbelastungen}
+    \label{tab: schaeffler}
+\end{table}
+Die ermittelten Werte entsprechen denen aus der radialen Belastung, da das Getriebe im Leerlauf stillsteht.

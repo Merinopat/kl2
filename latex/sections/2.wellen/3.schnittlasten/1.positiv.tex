@@ -1,0 +1,16 @@
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=\linewidth]{schnittlasten_positiv.jpg}
+    \caption{Positives Schnittufer der Antriebswelle}
+    \label{fig: schnitt_pos}
+\end{figure}
+\ref{fig: schnitt_pos} stellt das positive Schnittufer der Antriebswelle dar. Die Variable $x$ nimmt in diesem Bereich die Werte von $\left[0, l\tsub{an1}\right]$.
+\begin{align*}
+    % \sum\Vec{F}: && \myvec{-A\tx \\ -A\ty \\0 -A\tz} + \myvec{N\tx \\ Q\ty \\ Q\tz} & = \Vec{0} \\
+    \sum\Vec{M}\tsup{(S)}: &&  \myvec{M\tsub{an}\\ 0\\ 0} + \myvec{-x_1\\0\\0}\times\myvec{-A\tx \\ -A\ty \\ -A\tz} + \myvec{M\tsub{x1} \\ M\tsub{by1} \\ M\tsub{bz1}} & % = \Vec{0} \iffalse \\ && 
+     = \myvec{M\tsub{an}\\ 0\\ 0} + \myvec{ 0 \\ - x_1\cdot A\tz \\ x_1\cdot A\ty} + \myvec{M\tsub{x1} \\ M\tsub{by1} \\ M\tsub{bz1}} & = \Vec{0}
+\end{align*}
+Aus den obigen Gleichungen folgt, dass:
+\begin{equation*}% N\tx & = A\tx & Q\ty & = A\ty & Q\tz = -A\tz\\ 
+    M\tsub{x1} = -M\tsub{an} = - \ztot{M_an},\quad M\tsub{by1} = A\tz\cdot x_1 \quad \text{und} \quad M\tsub{bz1} = -A\ty\cdot x_1.
+\end{equation*}

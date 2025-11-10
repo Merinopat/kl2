@@ -1,0 +1,21 @@
+Die Bauteil-Flie\ss{}grenzen f\"ur Zug/Druck, Biegung und Torsion sind nach \parencite[Gl. (31) bis (32)]{trag1} zu berechnen.
+\begin{align*}
+    \text{Zug/Druck und Biegung:} && \sigma\tsub{zd,bFK} & = K_1\left(d\tsub{eff}\right)\cdot K\tsub{2F} \cdot \gamma\tsub{F} \cdot \sigma\tsub{B}\left(d\tsub{B}\right) \\
+    \text{Torsion:} && \tau\tsub{tFK} & = K_1\left(d\tsub{eff}\right)\cdot K\tsub{2F} \cdot \gamma\tsub{F} \cdot \frac{\sigma\tsub{B}\left(d\tsub{B}\right)}{\sqrt{3}}
+\end{align*}
+Die Werte des technologischen Gr\"o\ss{}eneinflussfaktoren f\"ur Streckgrenzen sind \ref{tab: technologischer_groesseneinflussfaktor} zu entnehmen. Die f\"ur Vollwellen statische St\"utzwirkung ist nach \parencite[Tab. 3]{trag1} definiert, siehe \ref{tab: statische_stuetzwirkung}
+Die Ergebnisse der obigen Gleichung sind in \ref{tab: bauteil} enthalten.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Beanspruchung & Formel & A & B & Einheit \\
+        \hline
+        Zug/Druck & $\sigma\tsub{zdFK}$ & \zwert{sigma_zdFKA} & \zwert{sigma_zdFKcr} & \\
+        Biegung & $\sigma\tsub{bFK}$ & \zwert{sigma_bFKA} & \zwert{sigma_bFKcr} & \zeinh{sigma_bFKcr}\\
+        Torsion & $\tau\tsub{tFK}$ & \zwert{tau_tFKA} & \zwert{tau_tFKcr}& \zeinh{tau_tFKA}\\
+        \hline \hline
+    \end{tabular}
+    \caption{Bauteil-Flie\ss{}grenzen}
+    \label{tab: bauteil}
+\end{table}

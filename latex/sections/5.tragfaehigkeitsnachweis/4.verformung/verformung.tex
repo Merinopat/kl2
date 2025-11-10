@@ -1,0 +1,57 @@
+Die Sicherheit f\"ur Vermeiden bleibender Verformung lautet nach \parencite[Gl. (25)]{trag1}:
+\begin{equation} \label{eq: sicherheit_verformung}
+    S = \frac{1}{ \sqrt{ \left( \frac{\sigma\tsub{zdmax}}{\sigma\tsub{zdFK}} + \frac{\sigma\tsub{bmax}}{\sigma\tsub{bFK}}\right)^2 + \left( \frac{\tau\tsub{tmax}}{\tau\tsub{tFK}} \right)^2 } }
+\end{equation}
+Die Maximale Spannungen wurden bereits in \ref{sec: wirkende_spannungen} berechnet. Die Bauteil-Flie\ss{}grenzen f\"ur Zug/Druck, Biegung und Torsion sind nach \parencite[Gl. (31) bis (32)]{trag1} zu berechnen.
+\begin{align*}
+    \text{Zug/Druck und Biegung:} && \sigma\tsub{zd,bFK} & = K_1\left(d\tsub{eff}\right)\cdot K\tsub{2F} \cdot \gamma\tsub{F} \cdot \sigma\tsub{S}\left(d\tsub{B}\right) \\
+    \text{Torsion:} && \tau\tsub{tFK} & = K_1\left(d\tsub{eff}\right)\cdot K\tsub{2F} \cdot \gamma\tsub{F} \cdot \frac{\sigma\tsub{S}\left(d\tsub{B}\right)}{\sqrt{3}}
+\end{align*}
+Die Werte des technologischen Gr\"o\ss{}eneinflussfaktoren f\"ur Streckgrenzen sind \ref{tab: technologischer_groesseneinflussfaktor} zu entnehmen. Die in \parencite[Tab. 3]{trag1} angegebene statische St\"utzwirkung $K\tsub{2F}$ f\"ur Vollwellen und Werkstoffe ohne harte Randschicht hängt von der Art der Beanspruchung ab, siehe \ref{tab: statische_stuetzwirkung}.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Gr\"o\ss{}e &Zug/Druck & Biegung 
+        & Torsion & Einheit \\
+        \hline
+        $K\tsub{2F}$ & 1{,}0 & 1{,}2 & 1{,}2 & -- \\
+        \hline \hline
+    \end{tabular}
+    \caption{Statische St\"utzwirkung $K\tsub{2F}$ f\"ur Vollwellen}
+    \label{tab: statische_stuetzwirkung}
+\end{table}
+Der Erhöhungsfaktor der Fließgrenze $\gamma\tsub{F}$ ist in \parencite[Tab. 2]{trag1} definiert. Der Kriteriumsparameter ist die in \ref{sec: formzahl} definierte formzahl $\alpha_{\sigma,\tau}$. Die Werte sind in \ref{tab: erhoehungsfaktor} veranschaulicht.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Stelle & Zug/Druck & Biegung & Torsion & Einheit \\
+        \hline 
+        A & \zwert{gamma_FzdA} & \zwert{gamma_FbA} & \zwert{gamma_FtA} & -- \\
+        B & \zwert{gamma_Fzdcr} & \zwert{gamma_Fbcr} & \zwert{gamma_Ftcr} & -- \\
+        \hline \hline
+    \end{tabular}
+    \caption{Erhöhungsfaktor der Fließgrenze $\gamma\tsub{F}$}
+    \label{tab: erhoehungsfaktor}
+\end{table}
+Die von dem Bezugsdurchmesser abh\"angige Streckgrenze $\sigma\tsub{S}(d\tsub{B})$ ist \ref{eq: zugfestigkeit_zugstreckgrenze} zu entnehmen. Die Ergebnisse der Gleichungen f\"ur die Bauteil-Flie\ss{}grenzen sind in \ref{tab: bauteil} enthalten.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Beanspruchung & Formel & A & B & Einheit \\
+        \hline
+        Zug/Druck & $\sigma\tsub{zdFK}$ & \zwert{sigma_zdFKA} & \zwert{sigma_zdFKcr} & \SI{}{N/mm^2} \\
+        Biegung & $\sigma\tsub{bFK}$ & \zwert{sigma_bFKA} & \zwert{sigma_bFKcr} & \SI{}{N/mm^2}\\
+        Torsion & $\tau\tsub{tFK}$ & \zwert{tau_tFKA} & \zwert{tau_tFKcr}& \SI{}{N/mm^2}\\
+        \hline \hline
+    \end{tabular}
+    \caption{Bauteil-Flie\ss{}grenzen}
+    \label{tab: bauteil}
+\end{table}
+Die in \ref{eq: sicherheit_verformung} beschriebene Sicherheit ist nur f\"ur die Stellen A und kritische Stelle zu berechnen. Es gilt:
+\begin{equation*}
+    S\tsub{A} = \zwert{S_VA} \quad \text{und} \quad S\tsub{B} = \zwert{S_Vcr}.
+\end{equation*}
+Die Mindestsicherheit $S\tsub{min}$ betr\"agt 1{,}2. Damit sind die betrachteten Stellen hinsichtlich der Vermeidung bleibender Verformung als tragf\"ahig einzustufen.

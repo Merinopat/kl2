@@ -1,0 +1,22 @@
+Gem\"a\ss{} \parencite[Abs. 6.1]{trag2} ist $K_1(d\tsub{eff})$ ein technologischer Gr\"o\ss{}eneinflussfaktor, der den Festigkeitsabfall bei größerem Bauteildurchmesser (z.B. durch schlechtere Härtung) berücksichtigt. Er gilt für alle Beanspruchungsarten und wird mit dem wirksamen Durchmesser $d\tsub{eff}$ berechnet. Ist nichts Näheres bekannt, gilt: $d\tsub{eff} = d\tsub{1}$, der größter Wellendurchmesser der Antriebswelle, siehe \ref{sec: zahnraddimensionen}. F\"ur Verg\"utungsst\"ahlen gelten die nach \parencite[Gl. (12) und (14)]{trag2} f\"ur die Zugfestigkeit $\sigma\tsub{B}$ und Streckgrenze $\sigma\tsub{S}$ :
+\begin{align*}
+    \text{Zugfestigkeit:} && K_1\left(d\tsub{eff}\right) & = 1 - 0{,}26 \cdot \log\left(\frac{d\tsub{eff}}{d\tsub{B}}\right), \\
+    \text{Streckgrenze:} && K_1\left(d\tsub{eff}\right) & = 1 - 0{,}34 \cdot \log\left(\frac{d\tsub{eff}}{d\tsub{B}}\right).
+\end{align*}
+Dabei betr\"agt der Bezugsdurchmesser $d\tsub{B}$ \SI{16}{mm}. \ref{tab: technologischer_groesseneinflussfaktor} veranschaulicht die Ergebnisse und zeigt die Auswirkung der technologischen Gr\"o\ss{}eneinflussfaktoren auf die Zugfestigkeit $\sigma\tsub{B}$ und Zugstreckgrenze $\sigma\tsub{S}$. Da der effektiver Durchmesser f\"ur alle Stellen gleich ist, sind die technische Gr\"o\ss{}eneinflussfaktoren der Stellen A, B und C gleich.
+\begin{table}[H]
+    \centering
+    \begin{tabular}{c c c c c}
+        \hline \hline
+        Gr\"o\ss{}e & Wert & Einheit \\
+        \hline
+        $ K_{1B}(d)$ & \zwert{K_1B} & -- \\
+        $ K_{1S}(d)$ & \zwert{K_1S} & -- \\
+        \hline 
+        $\sigma\tsub{B}(d)$ & \zwert{sigma_BAd} & \SI{}{\newton\per\milli\meter^2}\\
+        $\sigma\tsub{S}(d)$ & \zwert{sigma_SAd} & \SI{}{\newton\per\milli\meter^2} \\
+        \hline \hline
+    \end{tabular}
+    \caption{Zugfestigkeit und Zugstreckgrenzen anhand $K_1(d)$}% geometrischen Gr\"o\ss{}eneinflussfaktor}
+    \label{tab: technologischer_groesseneinflussfaktor}
+\end{table}
